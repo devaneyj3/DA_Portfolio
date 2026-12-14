@@ -1,0 +1,951 @@
+customer_id,company_name,customer_type,city,state,region,acquisition_date,status,sales_rep_id
+C0001,Harbor Inn,Grocery,Beaverton,OR,Seattle Metro,2025-07-30,Active,SR015
+C0002,Tide Hotel,Institutional,Vancouver,CA,Puget Sound,2024-12-08,Churned,SR007
+C0003,Coastal Cafe,Specialty Market,Bend,ID,Northern California,2025-02-26,Inactive,SR010
+C0004,Lakeside Tavern,Restaurant,Portland,CA,Puget Sound,2023-02-14,Churned,SR008
+C0005,Pier House,Caterer,Vancouver,OR,Northern California,2026-05-28,Active,SR004
+C0006,Tide Inn,Restaurant,Bend,OR,Seattle Metro,2026-07-09,Active,SR010
+C0007,Cascade House,Hotel,Beaverton,ID,Inland Northwest,2024-10-31,Active,SR017
+C0008,Wharf Resort,Grocery,Bellingham,WA,Oregon Coast,2024-07-12,Inactive,SR003
+C0009,Pier Catering,Caterer,Bend,WA,Oregon Coast,2023-10-16,Active,SR001
+C0010,Mountain View Foods,Institutional,Vancouver,CA,Northern California,2024-06-25,Active,SR012
+C0011,Emerald Grill,Caterer,Beaverton,ID,Inland Northwest,2023-08-10,Active,SR008
+C0012,Mountain View Lodge,Institutional,Medford,WA,Portland Metro,2026-08-19,Active,SR002
+C0013,Emerald Restaurant,Restaurant,Boise,OR,Oregon Coast,2023-03-18,Active,SR015
+C0014,Pine Hotel,Caterer,Spokane,CA,Northern California,2025-01-29,Active,SR004
+C0015,Wharf Seafood,Institutional,Bend,OR,Oregon Coast,2025-09-29,Active,SR015
+C0016,Coastal Foods,Caterer,Bend,WA,Oregon Coast,2024-04-28,Inactive,SR009
+C0017,Mountain View Market,Institutional,Salem,WA,Seattle Metro,2024-01-24,Churned,SR011
+C0018,Alder House,Restaurant,Beaverton,OR,Inland Northwest,2024-05-13,Churned,SR007
+C0019,Olympic Bar & Grill,Restaurant,Vancouver,OR,Portland Metro,2024-04-22,Active,SR018
+C0020,Coastal Grill,Hotel,Seattle,ID,Portland Metro,2024-05-28,Active,SR011
+C0021,Bayview Bistro,Institutional,Medford,WA,Northern California,2023-02-02,Active,SR003
+C0022,Northshore Club,Caterer,Bellevue,CA,Inland Northwest,2025-09-02,Active,SR008
+C0023,Cedar Lodge,Specialty Market,Seattle,WA,Oregon Coast,2026-06-13,Active,SR013
+C0024,Emerald Inn,Restaurant,Tacoma,ID,Inland Northwest,2025-05-23,Active,SR005
+C0025,Fir Diner,Caterer,Bellingham,CA,Inland Northwest,2023-05-15,Active,SR017
+C0026,Fir Hotel,Restaurant,Bellevue,OR,Oregon Coast,2024-08-26,Active,SR015
+C0027,Mountain View Catering,Specialty Market,Bellevue,ID,Oregon Coast,2024-04-12,Active,SR011
+C0028,Olympic Resort,Restaurant,Tacoma,WA,Seattle Metro,2026-09-24,Active,SR014
+C0029,Northshore Bistro,Caterer,Portland,ID,Northern California,2023-07-17,Active,SR004
+C0030,Riverside Seafood,Grocery,Olympia,ID,Seattle Metro,2025-04-21,Active,SR017
+C0031,Emerald Cafe,Restaurant,Bend,ID,Seattle Metro,2024-03-11,Active,SR009
+C0032,Riverside Eatery,Caterer,Beaverton,WA,Inland Northwest,2026-03-21,Active,SR009
+C0033,Tide Grocery,Grocery,Seattle,OR,Portland Metro,2023-03-01,Active,SR013
+C0034,Harbor Market,Institutional,Kirkland,OR,Oregon Coast,2023-05-23,Active,SR014
+C0035,Northshore Lodge,Institutional,Bellingham,WA,Seattle Metro,2025-07-18,Active,SR005
+C0036,Bayview Market,Grocery,Everett,CA,Oregon Coast,2023-11-19,Active,SR015
+C0037,Cedar Restaurant,Grocery,Medford,WA,Puget Sound,2025-04-28,Active,SR016
+C0038,Bayview Cafe,Specialty Market,Portland,WA,Portland Metro,2025-12-15,Active,SR010
+C0039,Wharf Lodge,Grocery,Bellevue,WA,Oregon Coast,2024-03-08,Active,SR014
+C0040,Pine Cafe,Caterer,Beaverton,ID,Seattle Metro,2023-12-26,Active,SR013
+C0041,Mountain View Market,Grocery,Medford,CA,Northern California,2023-03-28,Active,SR014
+C0042,Harbor Grocery,Hotel,Everett,ID,Seattle Metro,2024-08-15,Active,SR014
+C0043,Alder Catering,Caterer,Tacoma,CA,Puget Sound,2023-08-05,Active,SR011
+C0044,Cascade Market,Caterer,Bellevue,OR,Puget Sound,2024-03-29,Active,SR012
+C0045,Pier Restaurant,Hotel,Vancouver,OR,Portland Metro,2026-08-14,Active,SR005
+C0046,Emerald Inn,Caterer,Everett,ID,Northern California,2026-09-04,Active,SR011
+C0047,Emerald Inn,Institutional,Olympia,ID,Inland Northwest,2023-11-06,Active,SR002
+C0048,Tide Inn,Specialty Market,Portland,WA,Puget Sound,2024-12-21,Active,SR010
+C0049,Pacific Bar & Grill,Caterer,Kirkland,CA,Oregon Coast,2023-06-07,Active,SR018
+C0050,Alder House,Grocery,Renton,OR,Seattle Metro,2023-03-26,Active,SR015
+C0051,Seaside Market,Caterer,Eugene,WA,Portland Metro,2023-07-31,Active,SR015
+C0052,Fir Kitchen,Grocery,Bend,ID,Oregon Coast,2025-06-18,Active,SR014
+C0053,Bayview Grocery,Restaurant,Bellingham,WA,Inland Northwest,2024-11-23,Active,SR013
+C0054,Fir Bistro,Grocery,Tacoma,OR,Puget Sound,2024-08-04,Active,SR010
+C0055,Lakeside Bistro,Caterer,Tacoma,ID,Inland Northwest,2026-09-05,Active,SR013
+C0056,Olympic Club,Restaurant,Medford,ID,Seattle Metro,2026-08-10,Active,SR012
+C0057,Sound Grocery,Specialty Market,Salem,OR,Portland Metro,2024-09-24,Active,SR005
+C0058,Coastal Club,Caterer,Kirkland,WA,Northern California,2023-06-08,Active,SR011
+C0059,Lakeside Bistro,Hotel,Eugene,OR,Northern California,2026-06-19,Active,SR015
+C0060,Pier Inn,Caterer,Olympia,CA,Portland Metro,2023-03-31,Active,SR018
+C0061,Emerald House,Grocery,Everett,CA,Puget Sound,2024-05-04,Active,SR013
+C0062,Cascade House,Caterer,Spokane,ID,Seattle Metro,2025-10-26,Active,SR016
+C0063,Coastal Club,Restaurant,Olympia,WA,Portland Metro,2025-01-30,Active,SR009
+C0064,Olympic Hotel,Restaurant,Boise,CA,Puget Sound,2025-07-09,Inactive,SR001
+C0065,Cedar Foods,Hotel,Redding,WA,Puget Sound,2025-04-29,Active,SR008
+C0066,Coastal Grocery,Hotel,Spokane,WA,Puget Sound,2023-02-27,Active,SR016
+C0067,Emerald Inn,Caterer,Seattle,WA,Seattle Metro,2023-10-12,Active,SR009
+C0068,Pine Bar & Grill,Caterer,Medford,WA,Puget Sound,2024-03-17,Inactive,SR008
+C0069,Pier Hotel,Institutional,Everett,WA,Seattle Metro,2024-09-08,Active,SR016
+C0070,Cedar Diner,Hotel,Spokane,ID,Oregon Coast,2026-05-07,Active,SR001
+C0071,Alder Hotel,Hotel,Tacoma,ID,Seattle Metro,2026-06-13,Active,SR017
+C0072,Cedar Eatery,Restaurant,Redding,CA,Seattle Metro,2026-01-19,Active,SR013
+C0073,Harbor Foods,Restaurant,Bend,OR,Northern California,2025-02-03,Active,SR004
+C0074,Seaside Bistro,Restaurant,Bend,ID,Northern California,2026-04-06,Active,SR006
+C0075,Emerald Kitchen,Hotel,Tacoma,CA,Seattle Metro,2025-08-09,Churned,SR010
+C0076,Sound Seafood,Grocery,Olympia,CA,Inland Northwest,2024-02-17,Active,SR016
+C0077,Sound Lodge,Grocery,Portland,ID,Puget Sound,2024-06-02,Active,SR004
+C0078,Lakeside Inn,Specialty Market,Bellingham,OR,Oregon Coast,2025-01-23,Active,SR016
+C0079,Cedar Tavern,Restaurant,Medford,WA,Oregon Coast,2025-01-22,Churned,SR006
+C0080,Coastal Market,Grocery,Olympia,ID,Oregon Coast,2026-01-22,Active,SR014
+C0081,Northshore Inn,Restaurant,Bend,CA,Puget Sound,2023-12-08,Active,SR002
+C0082,Lakeside Foods,Caterer,Eugene,WA,Portland Metro,2023-06-03,Active,SR015
+C0083,Pier Foods,Grocery,Redding,WA,Inland Northwest,2023-03-13,Active,SR005
+C0084,Northshore Foods,Specialty Market,Tacoma,OR,Inland Northwest,2026-10-22,Active,SR012
+C0085,Wharf Cafe,Restaurant,Seattle,OR,Oregon Coast,2025-03-26,Active,SR017
+C0086,Coastal Tavern,Grocery,Everett,OR,Inland Northwest,2025-03-03,Inactive,SR010
+C0087,Olympic Market,Specialty Market,Eugene,CA,Seattle Metro,2025-10-02,Active,SR011
+C0088,Pacific Eatery,Caterer,Olympia,ID,Portland Metro,2026-09-29,Active,SR006
+C0089,Coastal House,Hotel,Boise,CA,Seattle Metro,2025-01-10,Active,SR012
+C0090,Mountain View Eatery,Hotel,Tacoma,WA,Puget Sound,2026-02-08,Active,SR013
+C0091,Riverside Diner,Restaurant,Spokane,ID,Northern California,2025-09-07,Active,SR003
+C0092,Cedar Foods,Hotel,Beaverton,OR,Portland Metro,2025-07-10,Active,SR014
+C0093,Bayview Restaurant,Caterer,Spokane,ID,Portland Metro,2025-10-26,Inactive,SR006
+C0094,Pier Foods,Caterer,Olympia,WA,Puget Sound,2024-10-22,Churned,SR007
+C0095,Wharf Bistro,Institutional,Olympia,WA,Inland Northwest,2026-07-24,Churned,SR006
+C0096,Olympic Kitchen,Institutional,Bellingham,WA,Seattle Metro,2026-04-27,Churned,SR003
+C0097,Alder Tavern,Institutional,Salem,CA,Inland Northwest,2023-04-04,Churned,SR001
+C0098,Pine Lodge,Institutional,Olympia,CA,Portland Metro,2025-10-16,Inactive,SR013
+C0099,Bayview Kitchen,Specialty Market,Medford,CA,Oregon Coast,2024-09-01,Active,SR007
+C0100,Seaside Grocery,Institutional,Bend,CA,Portland Metro,2024-11-27,Active,SR012
+C0101,Seaside Cafe,Specialty Market,Bellevue,ID,Oregon Coast,2025-11-20,Active,SR008
+C0102,Tide Catering,Caterer,Medford,OR,Portland Metro,2023-10-16,Active,SR011
+C0103,Sound Kitchen,Specialty Market,Kirkland,CA,Oregon Coast,2026-03-29,Active,SR010
+C0104,Lakeside Club,Specialty Market,Boise,OR,Inland Northwest,2025-10-15,Active,SR012
+C0105,Emerald Bar & Grill,Institutional,Renton,ID,Inland Northwest,2023-04-10,Active,SR001
+C0106,Wharf Foods,Specialty Market,Bend,WA,Oregon Coast,2023-08-09,Active,SR002
+C0107,Northshore Eatery,Grocery,Tacoma,CA,Inland Northwest,2026-03-13,Active,SR015
+C0108,Fir Bar & Grill,Restaurant,Spokane,WA,Oregon Coast,2026-01-31,Active,SR012
+C0109,Northshore Bistro,Hotel,Kirkland,CA,Inland Northwest,2024-11-25,Active,SR002
+C0110,Seaside Resort,Caterer,Everett,OR,Inland Northwest,2023-04-03,Active,SR017
+C0111,Fir Grocery,Hotel,Redding,ID,Inland Northwest,2023-10-14,Active,SR011
+C0112,Pine Resort,Institutional,Olympia,CA,Seattle Metro,2025-11-04,Inactive,SR012
+C0113,Riverside Diner,Grocery,Seattle,CA,Puget Sound,2024-11-09,Active,SR008
+C0114,Cascade Club,Institutional,Redding,OR,Northern California,2023-04-16,Active,SR008
+C0115,Coastal House,Restaurant,Everett,ID,Oregon Coast,2023-03-06,Active,SR005
+C0116,Riverside Club,Caterer,Renton,WA,Northern California,2025-04-25,Active,SR005
+C0117,Seaside Resort,Caterer,Redding,ID,Portland Metro,2025-11-28,Active,SR015
+C0118,Northshore Tavern,Caterer,Renton,OR,Portland Metro,2025-12-27,Active,SR009
+C0119,Tide Lodge,Institutional,Salem,CA,Puget Sound,2026-02-16,Active,SR016
+C0120,Wharf Lodge,Restaurant,Beaverton,CA,Oregon Coast,2024-12-15,Active,SR012
+C0121,Tide Market,Grocery,Everett,ID,Northern California,2023-10-27,Active,SR016
+C0122,Pine Tavern,Caterer,Vancouver,OR,Seattle Metro,2024-03-14,Active,SR008
+C0123,Cedar Cafe,Institutional,Boise,WA,Seattle Metro,2024-05-11,Active,SR014
+C0124,Coastal Bistro,Restaurant,Beaverton,OR,Oregon Coast,2024-11-07,Active,SR016
+C0125,Tide Grocery,Grocery,Portland,WA,Northern California,2025-09-04,Active,SR008
+C0126,Bayview Kitchen,Specialty Market,Eugene,WA,Oregon Coast,2025-12-31,Active,SR016
+C0127,Tide Seafood,Restaurant,Olympia,WA,Puget Sound,2024-01-17,Churned,SR010
+C0128,Pine Club,Specialty Market,Spokane,CA,Puget Sound,2025-07-19,Churned,SR007
+C0129,Mountain View Tavern,Institutional,Eugene,WA,Northern California,2023-08-19,Active,SR011
+C0130,Sound Kitchen,Caterer,Redding,CA,Inland Northwest,2024-08-27,Active,SR011
+C0131,Coastal Kitchen,Hotel,Renton,ID,Portland Metro,2023-06-27,Active,SR001
+C0132,Mountain View Tavern,Grocery,Olympia,WA,Puget Sound,2024-06-18,Active,SR012
+C0133,Coastal Inn,Grocery,Eugene,CA,Northern California,2024-04-28,Active,SR017
+C0134,Tide Foods,Caterer,Boise,OR,Portland Metro,2024-09-28,Active,SR016
+C0135,Fir Foods,Specialty Market,Beaverton,CA,Inland Northwest,2023-11-10,Active,SR007
+C0136,Fir Market,Caterer,Everett,ID,Seattle Metro,2024-05-21,Active,SR004
+C0137,Cedar House,Caterer,Beaverton,OR,Portland Metro,2023-05-07,Inactive,SR011
+C0138,Sound Diner,Specialty Market,Tacoma,CA,Seattle Metro,2025-12-01,Active,SR015
+C0139,Mountain View Diner,Restaurant,Beaverton,CA,Northern California,2023-09-28,Active,SR010
+C0140,Harbor House,Caterer,Tacoma,WA,Oregon Coast,2023-02-14,Active,SR012
+C0141,Bayview Market,Specialty Market,Portland,ID,Oregon Coast,2023-05-11,Active,SR006
+C0142,Riverside Foods,Specialty Market,Everett,CA,Oregon Coast,2023-10-05,Active,SR003
+C0143,Pine Bistro,Institutional,Bend,WA,Portland Metro,2026-10-30,Churned,SR018
+C0144,Pier Grill,Restaurant,Olympia,CA,Northern California,2025-03-15,Active,SR018
+C0145,Pier Cafe,Specialty Market,Bend,OR,Puget Sound,2025-05-18,Active,SR007
+C0146,Riverside Bar & Grill,Restaurant,Boise,OR,Seattle Metro,2023-08-20,Active,SR004
+C0147,Fir Seafood,Hotel,Portland,CA,Oregon Coast,2026-05-01,Active,SR008
+C0148,Bayview Bistro,Caterer,Olympia,OR,Northern California,2026-01-10,Active,SR011
+C0149,Seaside Cafe,Grocery,Spokane,OR,Oregon Coast,2026-03-28,Active,SR010
+C0150,Alder Kitchen,Institutional,Medford,CA,Seattle Metro,2024-07-17,Active,SR012
+C0151,Cedar Grocery,Institutional,Medford,CA,Portland Metro,2026-08-10,Active,SR010
+C0152,Pine Resort,Hotel,Boise,ID,Northern California,2025-02-09,Active,SR005
+C0153,Pine Hotel,Specialty Market,Beaverton,OR,Oregon Coast,2025-08-06,Inactive,SR008
+C0154,Pacific Inn,Grocery,Tacoma,OR,Seattle Metro,2024-06-06,Active,SR009
+C0155,Fir Seafood,Restaurant,Salem,OR,Oregon Coast,2025-02-11,Active,SR007
+C0156,Harbor House,Hotel,Bellevue,CA,Portland Metro,2024-11-12,Active,SR007
+C0157,Pine Grocery,Grocery,Redding,CA,Inland Northwest,2025-03-23,Inactive,SR012
+C0158,Cedar Resort,Specialty Market,Bellevue,CA,Puget Sound,2024-09-23,Active,SR007
+C0159,Bayview Diner,Hotel,Spokane,WA,Puget Sound,2025-01-29,Active,SR018
+C0160,Riverside Lodge,Hotel,Salem,ID,Portland Metro,2026-04-11,Active,SR013
+C0161,Emerald Eatery,Institutional,Bellingham,ID,Oregon Coast,2026-03-12,Inactive,SR016
+C0162,Northshore Kitchen,Hotel,Beaverton,CA,Portland Metro,2025-08-01,Active,SR018
+C0163,Cedar Seafood,Restaurant,Portland,WA,Oregon Coast,2026-08-07,Churned,SR005
+C0164,Olympic Grill,Hotel,Kirkland,CA,Puget Sound,2026-07-15,Active,SR002
+C0165,Fir Resort,Institutional,Renton,WA,Seattle Metro,2026-06-19,Active,SR018
+C0166,Harbor Club,Institutional,Vancouver,ID,Seattle Metro,2026-02-03,Active,SR017
+C0167,Cascade Restaurant,Restaurant,Kirkland,OR,Portland Metro,2026-10-12,Active,SR007
+C0168,Northshore Tavern,Specialty Market,Tacoma,ID,Oregon Coast,2026-06-23,Active,SR015
+C0169,Pier Lodge,Institutional,Tacoma,WA,Seattle Metro,2026-03-03,Active,SR013
+C0170,Emerald Seafood,Institutional,Seattle,OR,Seattle Metro,2025-02-15,Active,SR016
+C0171,Seaside Diner,Restaurant,Kirkland,WA,Portland Metro,2025-06-07,Active,SR007
+C0172,Bayview Market,Institutional,Vancouver,WA,Portland Metro,2026-03-06,Active,SR011
+C0173,Alder Bistro,Institutional,Redding,WA,Puget Sound,2023-02-02,Churned,SR006
+C0174,Lakeside Eatery,Grocery,Redding,OR,Northern California,2026-02-28,Active,SR003
+C0175,Northshore Seafood,Restaurant,Medford,OR,Seattle Metro,2025-10-22,Active,SR011
+C0176,Fir Catering,Grocery,Seattle,ID,Oregon Coast,2026-05-24,Active,SR016
+C0177,Lakeside Hotel,Hotel,Redding,WA,Inland Northwest,2024-04-12,Active,SR010
+C0178,Pacific Tavern,Hotel,Redding,OR,Northern California,2024-05-19,Active,SR013
+C0179,Pacific Grill,Grocery,Everett,ID,Puget Sound,2024-10-10,Active,SR004
+C0180,Riverside Inn,Caterer,Beaverton,CA,Seattle Metro,2023-09-29,Active,SR001
+C0181,Pacific Bar & Grill,Caterer,Bellingham,CA,Seattle Metro,2023-07-03,Active,SR010
+C0182,Pacific Eatery,Hotel,Kirkland,OR,Northern California,2025-04-27,Active,SR013
+C0183,Tide Tavern,Specialty Market,Spokane,WA,Portland Metro,2023-12-14,Active,SR014
+C0184,Emerald Market,Grocery,Vancouver,OR,Northern California,2024-07-19,Active,SR016
+C0185,Mountain View Restaurant,Hotel,Olympia,WA,Oregon Coast,2026-05-01,Active,SR011
+C0186,Seaside Inn,Grocery,Medford,OR,Puget Sound,2026-06-24,Active,SR011
+C0187,Sound Resort,Grocery,Eugene,CA,Puget Sound,2026-05-20,Churned,SR010
+C0188,Alder Cafe,Grocery,Redding,ID,Oregon Coast,2026-07-20,Active,SR012
+C0189,Sound Diner,Caterer,Eugene,WA,Northern California,2023-08-22,Churned,SR015
+C0190,Tide Market,Specialty Market,Renton,OR,Northern California,2024-03-05,Active,SR010
+C0191,Olympic Hotel,Specialty Market,Tacoma,CA,Inland Northwest,2024-05-10,Active,SR016
+C0192,Cedar Hotel,Caterer,Portland,ID,Northern California,2026-04-07,Active,SR018
+C0193,Pacific Restaurant,Hotel,Bend,OR,Northern California,2026-05-01,Active,SR002
+C0194,Lakeside Grocery,Specialty Market,Bellevue,WA,Seattle Metro,2026-02-27,Churned,SR009
+C0195,Cedar Eatery,Caterer,Boise,CA,Puget Sound,2024-03-30,Active,SR013
+C0196,Alder Club,Hotel,Bend,WA,Oregon Coast,2025-08-06,Active,SR004
+C0197,Pacific Restaurant,Institutional,Spokane,ID,Puget Sound,2024-08-28,Active,SR011
+C0198,Cedar Resort,Grocery,Renton,WA,Oregon Coast,2025-07-21,Active,SR015
+C0199,Bayview Restaurant,Restaurant,Bellingham,WA,Northern California,2024-10-15,Active,SR006
+C0200,Pine Kitchen,Grocery,Beaverton,CA,Oregon Coast,2024-05-14,Active,SR008
+C0201,Cascade Hotel,Specialty Market,Seattle,OR,Oregon Coast,2025-04-09,Active,SR014
+C0202,Sound House,Grocery,Tacoma,WA,Inland Northwest,2025-03-07,Active,SR006
+C0203,Mountain View Restaurant,Grocery,Renton,ID,Inland Northwest,2025-01-19,Active,SR013
+C0204,Coastal Foods,Grocery,Everett,OR,Northern California,2026-06-05,Active,SR010
+C0205,Olympic Grocery,Restaurant,Boise,ID,Seattle Metro,2026-06-12,Active,SR006
+C0206,Cedar Catering,Specialty Market,Spokane,CA,Oregon Coast,2025-02-03,Active,SR006
+C0207,Cascade Eatery,Hotel,Renton,ID,Portland Metro,2025-09-23,Active,SR006
+C0208,Fir Seafood,Grocery,Seattle,CA,Portland Metro,2024-10-06,Inactive,SR007
+C0209,Cedar Resort,Specialty Market,Renton,CA,Northern California,2025-02-25,Churned,SR015
+C0210,Alder Grill,Hotel,Olympia,WA,Puget Sound,2025-09-27,Active,SR008
+C0211,Mountain View Diner,Institutional,Renton,WA,Inland Northwest,2026-01-06,Active,SR004
+C0212,Northshore Eatery,Restaurant,Everett,OR,Oregon Coast,2024-07-02,Active,SR004
+C0213,Tide Seafood,Specialty Market,Vancouver,ID,Seattle Metro,2026-08-31,Active,SR015
+C0214,Pier House,Institutional,Bend,CA,Portland Metro,2023-08-29,Active,SR005
+C0215,Bayview Diner,Grocery,Beaverton,ID,Inland Northwest,2024-02-28,Active,SR018
+C0216,Tide Lodge,Caterer,Vancouver,WA,Portland Metro,2023-12-11,Active,SR014
+C0217,Olympic Bistro,Hotel,Spokane,ID,Portland Metro,2023-05-02,Churned,SR013
+C0218,Wharf Hotel,Specialty Market,Everett,WA,Northern California,2025-09-29,Active,SR003
+C0219,Wharf Foods,Specialty Market,Renton,ID,Inland Northwest,2025-04-05,Active,SR001
+C0220,Mountain View Foods,Restaurant,Beaverton,CA,Portland Metro,2023-07-10,Active,SR014
+C0221,Seaside Lodge,Grocery,Beaverton,OR,Inland Northwest,2024-03-09,Active,SR016
+C0222,Bayview Seafood,Restaurant,Everett,WA,Seattle Metro,2024-12-04,Inactive,SR006
+C0223,Riverside House,Institutional,Spokane,ID,Portland Metro,2025-06-22,Active,SR009
+C0224,Wharf Market,Grocery,Eugene,WA,Oregon Coast,2023-07-11,Active,SR010
+C0225,Pacific Restaurant,Restaurant,Salem,CA,Seattle Metro,2024-04-24,Active,SR005
+C0226,Mountain View Grill,Restaurant,Bellingham,WA,Oregon Coast,2026-04-30,Active,SR005
+C0227,Lakeside Market,Institutional,Bellevue,WA,Puget Sound,2025-09-05,Active,SR012
+C0228,Olympic Bistro,Restaurant,Kirkland,WA,Inland Northwest,2024-09-04,Active,SR006
+C0229,Sound Bistro,Specialty Market,Everett,OR,Seattle Metro,2025-06-20,Active,SR004
+C0230,Alder Catering,Grocery,Medford,ID,Portland Metro,2023-10-14,Active,SR008
+C0231,Pier Eatery,Caterer,Olympia,WA,Northern California,2024-07-21,Active,SR010
+C0232,Cedar House,Institutional,Redding,ID,Northern California,2024-02-25,Active,SR002
+C0233,Coastal Cafe,Specialty Market,Tacoma,WA,Puget Sound,2024-05-05,Active,SR011
+C0234,Alder Hotel,Grocery,Beaverton,OR,Oregon Coast,2023-09-28,Active,SR003
+C0235,Harbor Tavern,Hotel,Portland,WA,Oregon Coast,2023-02-04,Active,SR017
+C0236,Cedar Hotel,Specialty Market,Redding,WA,Northern California,2024-08-09,Active,SR018
+C0237,Wharf Market,Grocery,Tacoma,OR,Portland Metro,2026-01-06,Active,SR018
+C0238,Pacific Lodge,Institutional,Medford,OR,Seattle Metro,2024-10-31,Active,SR008
+C0239,Coastal Inn,Caterer,Portland,ID,Northern California,2023-06-26,Churned,SR006
+C0240,Olympic Grill,Hotel,Renton,ID,Inland Northwest,2023-09-02,Active,SR017
+C0241,Olympic Tavern,Institutional,Bellevue,WA,Puget Sound,2024-06-14,Active,SR014
+C0242,Wharf Diner,Institutional,Tacoma,CA,Oregon Coast,2024-07-11,Active,SR017
+C0243,Alder Kitchen,Grocery,Eugene,ID,Seattle Metro,2025-01-07,Active,SR004
+C0244,Harbor Seafood,Restaurant,Boise,WA,Oregon Coast,2024-04-12,Active,SR012
+C0245,Cascade Seafood,Caterer,Medford,OR,Puget Sound,2025-02-23,Churned,SR008
+C0246,Seaside Tavern,Restaurant,Bend,WA,Inland Northwest,2025-05-02,Inactive,SR002
+C0247,Cedar Seafood,Specialty Market,Tacoma,CA,Puget Sound,2024-01-03,Active,SR010
+C0248,Mountain View Grill,Grocery,Salem,ID,Inland Northwest,2024-11-01,Active,SR010
+C0249,Northshore Diner,Specialty Market,Salem,OR,Portland Metro,2026-06-29,Active,SR001
+C0250,Pine Foods,Institutional,Seattle,ID,Seattle Metro,2025-04-19,Active,SR013
+C0251,Cedar Cafe,Specialty Market,Renton,WA,Portland Metro,2024-09-21,Active,SR009
+C0252,Pier Club,Specialty Market,Bend,CA,Northern California,2023-07-10,Active,SR003
+C0253,Olympic Catering,Restaurant,Portland,CA,Northern California,2026-04-04,Active,SR005
+C0254,Seaside Catering,Institutional,Bellingham,ID,Oregon Coast,2024-04-29,Active,SR009
+C0255,Sound Bistro,Caterer,Bellevue,OR,Seattle Metro,2024-04-23,Active,SR006
+C0256,Riverside Restaurant,Caterer,Bend,OR,Oregon Coast,2025-07-09,Active,SR010
+C0257,Coastal Market,Hotel,Olympia,WA,Portland Metro,2025-08-06,Active,SR011
+C0258,Pier Foods,Specialty Market,Kirkland,WA,Northern California,2023-10-31,Active,SR010
+C0259,Cascade Grill,Specialty Market,Everett,OR,Seattle Metro,2024-06-16,Inactive,SR015
+C0260,Olympic Restaurant,Restaurant,Portland,OR,Portland Metro,2023-07-28,Active,SR007
+C0261,Pacific Diner,Caterer,Vancouver,WA,Seattle Metro,2025-03-31,Active,SR003
+C0262,Mountain View Bistro,Restaurant,Bellingham,WA,Seattle Metro,2024-02-09,Inactive,SR015
+C0263,Alder Hotel,Institutional,Redding,CA,Seattle Metro,2023-04-14,Active,SR013
+C0264,Northshore House,Hotel,Vancouver,ID,Oregon Coast,2026-10-31,Active,SR005
+C0265,Fir Cafe,Institutional,Olympia,CA,Oregon Coast,2023-03-12,Active,SR018
+C0266,Wharf Catering,Hotel,Medford,OR,Northern California,2025-09-08,Active,SR017
+C0267,Pine Grill,Specialty Market,Bend,CA,Inland Northwest,2024-05-25,Active,SR016
+C0268,Cedar Grocery,Specialty Market,Vancouver,OR,Seattle Metro,2024-12-05,Inactive,SR011
+C0269,Wharf Seafood,Specialty Market,Kirkland,ID,Inland Northwest,2026-05-07,Active,SR008
+C0270,Pier Tavern,Caterer,Portland,OR,Inland Northwest,2023-11-23,Active,SR013
+C0271,Cascade Kitchen,Hotel,Bellingham,ID,Inland Northwest,2024-12-27,Churned,SR001
+C0272,Alder Bistro,Caterer,Salem,CA,Inland Northwest,2024-12-21,Churned,SR010
+C0273,Pacific Seafood,Hotel,Boise,WA,Inland Northwest,2023-12-26,Active,SR016
+C0274,Fir House,Hotel,Bellingham,OR,Puget Sound,2023-01-02,Active,SR002
+C0275,Olympic Restaurant,Caterer,Bend,WA,Puget Sound,2023-02-14,Active,SR013
+C0276,Tide Grocery,Hotel,Eugene,CA,Northern California,2026-04-15,Active,SR016
+C0277,Pine Bar & Grill,Grocery,Boise,OR,Oregon Coast,2026-08-22,Active,SR010
+C0278,Harbor Diner,Specialty Market,Portland,OR,Inland Northwest,2024-08-26,Active,SR011
+C0279,Alder Restaurant,Specialty Market,Spokane,ID,Northern California,2026-06-06,Active,SR003
+C0280,Seaside Kitchen,Institutional,Tacoma,ID,Oregon Coast,2024-05-02,Active,SR001
+C0281,Pacific Foods,Grocery,Bellevue,WA,Seattle Metro,2024-06-27,Active,SR013
+C0282,Cascade Hotel,Specialty Market,Redding,ID,Inland Northwest,2025-06-16,Active,SR013
+C0283,Alder Cafe,Hotel,Everett,WA,Seattle Metro,2023-07-27,Inactive,SR010
+C0284,Coastal Market,Grocery,Eugene,CA,Portland Metro,2023-02-11,Active,SR003
+C0285,Pacific Grocery,Caterer,Renton,WA,Oregon Coast,2026-01-25,Churned,SR006
+C0286,Cascade Seafood,Restaurant,Bellingham,OR,Portland Metro,2026-05-28,Inactive,SR014
+C0287,Pine Tavern,Institutional,Olympia,ID,Portland Metro,2026-02-08,Active,SR004
+C0288,Pine Resort,Hotel,Portland,ID,Seattle Metro,2023-04-12,Active,SR014
+C0289,Fir Resort,Hotel,Bellevue,WA,Portland Metro,2023-06-29,Active,SR006
+C0290,Pacific Resort,Restaurant,Olympia,CA,Oregon Coast,2026-07-31,Active,SR016
+C0291,Pine Catering,Hotel,Bend,CA,Puget Sound,2026-09-15,Active,SR006
+C0292,Mountain View Inn,Grocery,Boise,ID,Inland Northwest,2025-07-01,Active,SR002
+C0293,Coastal Market,Institutional,Bend,CA,Inland Northwest,2023-11-06,Active,SR008
+C0294,Lakeside Club,Specialty Market,Beaverton,CA,Inland Northwest,2026-02-07,Active,SR008
+C0295,Lakeside Seafood,Caterer,Kirkland,OR,Seattle Metro,2025-09-02,Active,SR015
+C0296,Cascade House,Hotel,Spokane,WA,Oregon Coast,2023-12-21,Churned,SR003
+C0297,Olympic Bar & Grill,Grocery,Bellingham,WA,Seattle Metro,2026-10-31,Active,SR013
+C0298,Seaside Tavern,Caterer,Everett,WA,Northern California,2026-02-13,Active,SR017
+C0299,Olympic Bistro,Caterer,Bellevue,WA,Inland Northwest,2025-05-09,Active,SR004
+C0300,Northshore Hotel,Grocery,Redding,CA,Inland Northwest,2024-08-08,Inactive,SR016
+C0301,Lakeside Bistro,Caterer,Redding,WA,Oregon Coast,2023-03-18,Active,SR011
+C0302,Emerald Tavern,Grocery,Seattle,ID,Puget Sound,2024-05-01,Active,SR010
+C0303,Coastal Cafe,Hotel,Olympia,CA,Puget Sound,2024-07-28,Inactive,SR009
+C0304,Pacific House,Specialty Market,Salem,CA,Northern California,2025-05-03,Active,SR016
+C0305,Bayview Club,Hotel,Tacoma,ID,Northern California,2025-11-23,Inactive,SR017
+C0306,Cedar Diner,Restaurant,Eugene,OR,Portland Metro,2025-04-06,Active,SR002
+C0307,Bayview Foods,Institutional,Salem,ID,Puget Sound,2024-05-25,Active,SR015
+C0308,Coastal Grill,Hotel,Bend,CA,Inland Northwest,2025-10-31,Active,SR015
+C0309,Emerald Diner,Caterer,Bend,ID,Portland Metro,2023-12-30,Churned,SR009
+C0310,Lakeside Seafood,Hotel,Salem,OR,Northern California,2023-07-05,Active,SR008
+C0311,Riverside Club,Restaurant,Seattle,CA,Portland Metro,2026-10-19,Active,SR006
+C0312,Pier Tavern,Caterer,Olympia,ID,Oregon Coast,2026-05-16,Active,SR013
+C0313,Sound Inn,Grocery,Kirkland,CA,Inland Northwest,2024-12-15,Active,SR004
+C0314,Northshore Eatery,Institutional,Olympia,ID,Northern California,2023-01-16,Active,SR004
+C0315,Wharf Grocery,Grocery,Vancouver,ID,Portland Metro,2025-09-13,Active,SR005
+C0316,Bayview Bar & Grill,Specialty Market,Bellingham,OR,Northern California,2025-11-25,Active,SR001
+C0317,Tide Tavern,Specialty Market,Redding,CA,Northern California,2026-09-04,Active,SR002
+C0318,Alder House,Grocery,Boise,CA,Northern California,2026-04-09,Active,SR012
+C0319,Cascade Eatery,Hotel,Olympia,WA,Oregon Coast,2025-11-04,Active,SR005
+C0320,Pine Kitchen,Institutional,Bellingham,WA,Portland Metro,2024-06-13,Active,SR012
+C0321,Tide Hotel,Grocery,Bend,ID,Inland Northwest,2024-04-02,Active,SR010
+C0322,Emerald Seafood,Institutional,Tacoma,CA,Portland Metro,2025-08-07,Inactive,SR017
+C0323,Lakeside Club,Grocery,Medford,WA,Portland Metro,2023-09-03,Inactive,SR005
+C0324,Alder Inn,Hotel,Bellingham,OR,Seattle Metro,2024-02-15,Active,SR016
+C0325,Cascade Grocery,Institutional,Portland,WA,Oregon Coast,2024-11-12,Active,SR009
+C0326,Cascade Diner,Hotel,Renton,WA,Portland Metro,2024-03-04,Active,SR014
+C0327,Riverside Resort,Specialty Market,Seattle,WA,Inland Northwest,2026-07-21,Active,SR007
+C0328,Seaside Club,Hotel,Seattle,WA,Northern California,2025-02-03,Churned,SR008
+C0329,Northshore Lodge,Hotel,Bellevue,CA,Inland Northwest,2024-04-08,Active,SR010
+C0330,Bayview Lodge,Grocery,Everett,ID,Oregon Coast,2023-12-09,Active,SR005
+C0331,Emerald Foods,Hotel,Eugene,CA,Seattle Metro,2024-12-02,Churned,SR008
+C0332,Olympic House,Institutional,Seattle,OR,Seattle Metro,2024-04-04,Active,SR012
+C0333,Lakeside Tavern,Caterer,Portland,WA,Northern California,2026-08-25,Active,SR004
+C0334,Bayview Restaurant,Specialty Market,Everett,CA,Seattle Metro,2026-08-31,Inactive,SR018
+C0335,Olympic House,Institutional,Seattle,ID,Oregon Coast,2024-06-01,Active,SR004
+C0336,Fir Bar & Grill,Institutional,Spokane,CA,Seattle Metro,2026-09-18,Active,SR017
+C0337,Coastal Restaurant,Specialty Market,Salem,OR,Puget Sound,2026-06-19,Active,SR017
+C0338,Riverside Lodge,Hotel,Portland,CA,Portland Metro,2024-02-18,Active,SR016
+C0339,Harbor Market,Restaurant,Renton,OR,Seattle Metro,2024-11-08,Active,SR017
+C0340,Coastal Tavern,Institutional,Boise,CA,Puget Sound,2023-06-03,Active,SR009
+C0341,Cascade Seafood,Grocery,Bend,ID,Oregon Coast,2025-08-08,Active,SR004
+C0342,Bayview Grill,Hotel,Eugene,ID,Puget Sound,2023-07-14,Inactive,SR015
+C0343,Pacific Foods,Grocery,Eugene,WA,Oregon Coast,2026-06-27,Active,SR013
+C0344,Lakeside Resort,Specialty Market,Eugene,WA,Portland Metro,2025-07-23,Active,SR002
+C0345,Alder Resort,Caterer,Everett,OR,Inland Northwest,2023-11-23,Active,SR013
+C0346,Olympic Resort,Specialty Market,Bellevue,CA,Oregon Coast,2025-01-04,Active,SR002
+C0347,Seaside Grill,Institutional,Kirkland,OR,Northern California,2023-05-10,Active,SR011
+C0348,Fir Restaurant,Specialty Market,Boise,CA,Puget Sound,2025-11-29,Active,SR013
+C0349,Pine Bar & Grill,Restaurant,Seattle,OR,Inland Northwest,2023-11-01,Inactive,SR016
+C0350,Pacific Resort,Grocery,Boise,ID,Puget Sound,2025-10-12,Inactive,SR002
+C0351,Lakeside Catering,Hotel,Tacoma,CA,Oregon Coast,2025-11-04,Active,SR015
+C0352,Mountain View Grocery,Restaurant,Renton,WA,Seattle Metro,2023-06-30,Inactive,SR013
+C0353,Pine Grill,Restaurant,Olympia,OR,Northern California,2025-04-24,Active,SR015
+C0354,Bayview Cafe,Specialty Market,Bellingham,CA,Northern California,2024-11-29,Active,SR012
+C0355,Pier Grill,Grocery,Bend,ID,Inland Northwest,2025-07-15,Active,SR017
+C0356,Bayview Kitchen,Specialty Market,Spokane,CA,Seattle Metro,2025-02-04,Active,SR009
+C0357,Coastal Catering,Hotel,Everett,OR,Northern California,2026-06-05,Active,SR011
+C0358,Bayview Diner,Restaurant,Everett,CA,Northern California,2023-08-09,Active,SR017
+C0359,Harbor Club,Institutional,Portland,CA,Inland Northwest,2023-10-03,Churned,SR016
+C0360,Cascade Diner,Hotel,Spokane,WA,Oregon Coast,2025-11-07,Active,SR011
+C0361,Riverside Bar & Grill,Institutional,Boise,ID,Oregon Coast,2025-10-29,Inactive,SR011
+C0362,Olympic Bistro,Specialty Market,Kirkland,ID,Northern California,2024-08-25,Active,SR018
+C0363,Pine House,Hotel,Salem,ID,Northern California,2024-10-04,Active,SR012
+C0364,Cascade Club,Caterer,Bellingham,WA,Puget Sound,2026-10-09,Active,SR018
+C0365,Riverside Eatery,Grocery,Medford,WA,Inland Northwest,2025-09-10,Active,SR004
+C0366,Bayview Seafood,Hotel,Vancouver,OR,Puget Sound,2023-02-21,Active,SR009
+C0367,Tide House,Caterer,Portland,ID,Oregon Coast,2023-10-27,Inactive,SR004
+C0368,Pine Cafe,Institutional,Beaverton,CA,Portland Metro,2026-06-15,Inactive,SR017
+C0369,Bayview Catering,Specialty Market,Medford,ID,Inland Northwest,2024-08-12,Active,SR002
+C0370,Sound Bar & Grill,Specialty Market,Boise,ID,Inland Northwest,2023-01-27,Active,SR018
+C0371,Sound Lodge,Specialty Market,Eugene,WA,Portland Metro,2026-05-20,Active,SR006
+C0372,Bayview Hotel,Grocery,Beaverton,ID,Portland Metro,2025-11-18,Active,SR006
+C0373,Harbor Grocery,Specialty Market,Spokane,WA,Portland Metro,2026-04-11,Inactive,SR011
+C0374,Fir Lodge,Specialty Market,Beaverton,ID,Seattle Metro,2026-05-07,Active,SR011
+C0375,Cascade Club,Restaurant,Kirkland,OR,Oregon Coast,2025-12-12,Active,SR018
+C0376,Northshore Cafe,Hotel,Bellingham,ID,Puget Sound,2026-01-04,Active,SR010
+C0377,Fir Club,Specialty Market,Beaverton,WA,Seattle Metro,2024-03-23,Churned,SR012
+C0378,Fir Bar & Grill,Hotel,Portland,ID,Oregon Coast,2025-07-01,Active,SR004
+C0379,Tide Grill,Caterer,Bend,CA,Oregon Coast,2025-03-01,Active,SR002
+C0380,Sound Grocery,Caterer,Tacoma,WA,Portland Metro,2024-08-30,Inactive,SR018
+C0381,Pacific House,Institutional,Salem,CA,Seattle Metro,2025-12-28,Active,SR007
+C0382,Riverside Market,Institutional,Spokane,WA,Oregon Coast,2026-01-06,Inactive,SR011
+C0383,Bayview Kitchen,Grocery,Beaverton,WA,Inland Northwest,2023-03-19,Active,SR008
+C0384,Mountain View Catering,Specialty Market,Bellingham,WA,Oregon Coast,2024-06-13,Active,SR004
+C0385,Fir Market,Institutional,Portland,WA,Puget Sound,2025-12-31,Active,SR017
+C0386,Tide Bar & Grill,Restaurant,Olympia,CA,Oregon Coast,2023-08-06,Active,SR013
+C0387,Cascade Eatery,Hotel,Spokane,CA,Inland Northwest,2026-09-15,Active,SR010
+C0388,Northshore Grill,Caterer,Beaverton,OR,Seattle Metro,2026-07-22,Active,SR002
+C0389,Lakeside Eatery,Caterer,Tacoma,ID,Portland Metro,2023-01-11,Active,SR012
+C0390,Cedar Bistro,Hotel,Eugene,OR,Inland Northwest,2024-03-09,Active,SR009
+C0391,Alder Seafood,Caterer,Everett,WA,Puget Sound,2024-02-02,Active,SR003
+C0392,Alder Resort,Grocery,Bend,OR,Northern California,2024-05-28,Active,SR008
+C0393,Pacific House,Grocery,Renton,CA,Puget Sound,2023-07-24,Active,SR010
+C0394,Alder Foods,Grocery,Medford,OR,Seattle Metro,2026-04-11,Active,SR011
+C0395,Riverside Tavern,Grocery,Spokane,ID,Oregon Coast,2024-05-19,Active,SR015
+C0396,Tide Resort,Caterer,Bellevue,OR,Northern California,2025-07-01,Active,SR003
+C0397,Olympic Eatery,Hotel,Vancouver,WA,Northern California,2024-07-28,Inactive,SR003
+C0398,Harbor Diner,Caterer,Redding,OR,Seattle Metro,2023-02-08,Inactive,SR018
+C0399,Pine Resort,Institutional,Spokane,ID,Oregon Coast,2024-06-17,Active,SR008
+C0400,Tide Bistro,Specialty Market,Kirkland,WA,Oregon Coast,2026-04-22,Active,SR012
+C0401,Pier Bar & Grill,Institutional,Eugene,OR,Oregon Coast,2025-10-25,Active,SR006
+C0402,Alder Bistro,Institutional,Renton,ID,Seattle Metro,2024-01-02,Active,SR008
+C0403,Wharf Foods,Hotel,Portland,OR,Inland Northwest,2025-09-25,Active,SR012
+C0404,Mountain View Seafood,Restaurant,Bellingham,WA,Northern California,2025-03-05,Active,SR017
+C0405,Wharf Diner,Caterer,Eugene,CA,Northern California,2026-07-21,Inactive,SR013
+C0406,Pacific Club,Grocery,Redding,OR,Inland Northwest,2025-01-18,Active,SR013
+C0407,Northshore Resort,Specialty Market,Seattle,OR,Oregon Coast,2024-12-23,Active,SR006
+C0408,Wharf House,Hotel,Eugene,OR,Puget Sound,2024-04-16,Active,SR004
+C0409,Seaside Restaurant,Specialty Market,Renton,CA,Portland Metro,2026-09-15,Active,SR006
+C0410,Harbor Cafe,Restaurant,Spokane,OR,Portland Metro,2026-08-18,Inactive,SR017
+C0411,Olympic Seafood,Hotel,Vancouver,OR,Inland Northwest,2023-03-22,Inactive,SR013
+C0412,Harbor Lodge,Restaurant,Salem,CA,Inland Northwest,2026-05-12,Churned,SR016
+C0413,Riverside Bar & Grill,Hotel,Eugene,ID,Portland Metro,2025-09-13,Active,SR011
+C0414,Pacific Cafe,Specialty Market,Redding,OR,Seattle Metro,2025-07-17,Active,SR001
+C0415,Cedar Hotel,Hotel,Bellevue,OR,Oregon Coast,2024-02-19,Active,SR002
+C0416,Coastal Market,Specialty Market,Spokane,WA,Northern California,2025-12-24,Active,SR014
+C0417,Bayview Club,Specialty Market,Boise,CA,Oregon Coast,2025-12-05,Active,SR012
+C0418,Alder Restaurant,Specialty Market,Spokane,ID,Oregon Coast,2026-04-21,Active,SR008
+C0419,Pine Hotel,Grocery,Salem,WA,Northern California,2023-06-21,Active,SR001
+C0420,Cedar Grill,Specialty Market,Salem,ID,Oregon Coast,2026-03-29,Active,SR012
+C0421,Alder Tavern,Grocery,Beaverton,CA,Inland Northwest,2023-08-07,Active,SR012
+C0422,Lakeside House,Specialty Market,Beaverton,CA,Portland Metro,2026-06-07,Active,SR012
+C0423,Wharf Lodge,Caterer,Bend,CA,Northern California,2026-02-19,Active,SR005
+C0424,Pier Inn,Institutional,Eugene,WA,Portland Metro,2026-09-12,Active,SR017
+C0425,Pine Bar & Grill,Institutional,Portland,OR,Oregon Coast,2025-03-31,Active,SR001
+C0426,Emerald Bar & Grill,Specialty Market,Tacoma,WA,Puget Sound,2023-07-06,Inactive,SR008
+C0427,Bayview Catering,Specialty Market,Kirkland,ID,Northern California,2025-01-29,Active,SR002
+C0428,Mountain View Grill,Hotel,Kirkland,ID,Portland Metro,2023-12-25,Active,SR002
+C0429,Pier Bar & Grill,Hotel,Portland,ID,Portland Metro,2026-05-12,Active,SR001
+C0430,Wharf Catering,Grocery,Redding,CA,Inland Northwest,2023-11-19,Active,SR007
+C0431,Pacific Market,Caterer,Olympia,ID,Puget Sound,2025-11-26,Active,SR009
+C0432,Sound Inn,Specialty Market,Seattle,ID,Portland Metro,2024-04-08,Active,SR014
+C0433,Pacific Club,Grocery,Bellingham,WA,Inland Northwest,2025-11-02,Active,SR009
+C0434,Alder Tavern,Institutional,Everett,CA,Inland Northwest,2026-01-06,Active,SR016
+C0435,Mountain View Inn,Caterer,Seattle,CA,Seattle Metro,2024-05-13,Active,SR009
+C0436,Pier Cafe,Grocery,Medford,ID,Inland Northwest,2023-05-19,Active,SR018
+C0437,Wharf Cafe,Grocery,Tacoma,CA,Northern California,2023-01-20,Active,SR011
+C0438,Cascade Resort,Grocery,Bend,OR,Inland Northwest,2023-06-05,Active,SR009
+C0439,Sound Resort,Institutional,Salem,OR,Northern California,2024-01-10,Churned,SR008
+C0440,Sound Cafe,Caterer,Bend,OR,Seattle Metro,2024-06-27,Active,SR004
+C0441,Emerald Bar & Grill,Restaurant,Beaverton,WA,Oregon Coast,2023-06-10,Active,SR012
+C0442,Alder Tavern,Specialty Market,Eugene,ID,Oregon Coast,2026-06-25,Active,SR008
+C0443,Cedar Hotel,Specialty Market,Beaverton,WA,Inland Northwest,2026-03-27,Active,SR012
+C0444,Cascade Inn,Restaurant,Kirkland,CA,Puget Sound,2025-03-17,Inactive,SR001
+C0445,Lakeside Diner,Restaurant,Bellingham,ID,Inland Northwest,2023-01-25,Active,SR009
+C0446,Pier Tavern,Specialty Market,Bellingham,ID,Portland Metro,2024-01-19,Active,SR016
+C0447,Northshore Foods,Specialty Market,Vancouver,CA,Portland Metro,2025-05-18,Active,SR005
+C0448,Coastal Tavern,Hotel,Beaverton,CA,Oregon Coast,2026-03-25,Active,SR007
+C0449,Olympic Resort,Restaurant,Eugene,CA,Oregon Coast,2023-10-26,Active,SR005
+C0450,Seaside Resort,Grocery,Vancouver,WA,Oregon Coast,2026-07-15,Active,SR004
+C0451,Wharf Resort,Institutional,Bellevue,CA,Northern California,2023-12-01,Active,SR011
+C0452,Pine Eatery,Grocery,Bend,WA,Oregon Coast,2024-06-16,Active,SR004
+C0453,Fir House,Caterer,Beaverton,OR,Puget Sound,2024-12-20,Inactive,SR012
+C0454,Emerald Inn,Restaurant,Redding,ID,Oregon Coast,2024-10-27,Active,SR005
+C0455,Seaside Hotel,Institutional,Redding,WA,Seattle Metro,2023-12-10,Active,SR006
+C0456,Seaside Lodge,Institutional,Vancouver,CA,Puget Sound,2024-12-04,Active,SR015
+C0457,Cedar Inn,Specialty Market,Eugene,OR,Seattle Metro,2025-01-13,Active,SR005
+C0458,Pacific House,Hotel,Redding,WA,Seattle Metro,2024-04-25,Active,SR003
+C0459,Harbor Catering,Caterer,Tacoma,WA,Puget Sound,2025-08-27,Active,SR005
+C0460,Lakeside Lodge,Hotel,Boise,ID,Oregon Coast,2023-06-22,Active,SR005
+C0461,Cascade Grill,Restaurant,Bend,ID,Oregon Coast,2023-09-26,Active,SR015
+C0462,Pine Inn,Hotel,Beaverton,OR,Inland Northwest,2026-01-12,Churned,SR015
+C0463,Alder Hotel,Caterer,Beaverton,ID,Puget Sound,2026-07-16,Active,SR016
+C0464,Pacific Inn,Grocery,Bend,CA,Puget Sound,2026-01-10,Active,SR005
+C0465,Cedar Bistro,Grocery,Olympia,CA,Inland Northwest,2024-09-13,Active,SR001
+C0466,Emerald Lodge,Restaurant,Medford,ID,Inland Northwest,2025-10-04,Churned,SR008
+C0467,Sound Hotel,Caterer,Medford,CA,Portland Metro,2023-01-15,Active,SR006
+C0468,Lakeside Cafe,Grocery,Tacoma,CA,Northern California,2026-08-15,Active,SR008
+C0469,Fir Tavern,Grocery,Beaverton,ID,Oregon Coast,2025-11-24,Active,SR007
+C0470,Tide Restaurant,Institutional,Everett,CA,Puget Sound,2023-05-21,Active,SR016
+C0471,Olympic Seafood,Caterer,Seattle,OR,Seattle Metro,2024-01-20,Active,SR010
+C0472,Mountain View Grill,Hotel,Tacoma,OR,Seattle Metro,2024-07-05,Active,SR016
+C0473,Tide Resort,Grocery,Everett,WA,Puget Sound,2024-03-20,Active,SR003
+C0474,Lakeside Market,Caterer,Renton,OR,Portland Metro,2023-10-27,Active,SR009
+C0475,Coastal Cafe,Specialty Market,Everett,OR,Northern California,2025-02-20,Inactive,SR002
+C0476,Coastal Club,Institutional,Salem,CA,Oregon Coast,2024-02-12,Active,SR010
+C0477,Bayview Eatery,Caterer,Bellevue,ID,Oregon Coast,2024-10-23,Active,SR010
+C0478,Bayview House,Restaurant,Boise,CA,Puget Sound,2024-02-11,Active,SR001
+C0479,Alder Restaurant,Specialty Market,Boise,WA,Seattle Metro,2023-12-09,Active,SR016
+C0480,Pacific Cafe,Hotel,Renton,WA,Northern California,2026-05-06,Active,SR011
+C0481,Northshore Bistro,Institutional,Beaverton,WA,Portland Metro,2026-07-04,Active,SR016
+C0482,Pine Foods,Specialty Market,Salem,WA,Northern California,2024-04-21,Active,SR013
+C0483,Wharf Seafood,Specialty Market,Everett,ID,Inland Northwest,2025-01-03,Active,SR016
+C0484,Pine Foods,Grocery,Everett,ID,Inland Northwest,2024-01-24,Active,SR018
+C0485,Olympic Inn,Grocery,Vancouver,ID,Oregon Coast,2023-11-25,Active,SR001
+C0486,Cascade Grill,Caterer,Bend,OR,Puget Sound,2026-07-30,Active,SR003
+C0487,Lakeside House,Caterer,Renton,OR,Inland Northwest,2026-09-10,Churned,SR010
+C0488,Seaside Restaurant,Restaurant,Kirkland,WA,Seattle Metro,2024-10-22,Active,SR005
+C0489,Sound Restaurant,Specialty Market,Salem,WA,Seattle Metro,2024-01-01,Inactive,SR013
+C0490,Fir Diner,Grocery,Portland,ID,Portland Metro,2026-09-09,Active,SR003
+C0491,Sound Resort,Restaurant,Everett,WA,Puget Sound,2023-01-27,Churned,SR018
+C0492,Bayview Bar & Grill,Grocery,Kirkland,WA,Northern California,2025-05-01,Inactive,SR003
+C0493,Sound Club,Restaurant,Bellevue,OR,Inland Northwest,2024-09-14,Active,SR013
+C0494,Pier Diner,Institutional,Eugene,CA,Northern California,2024-01-24,Active,SR004
+C0495,Mountain View Hotel,Restaurant,Eugene,OR,Inland Northwest,2026-07-31,Active,SR013
+C0496,Cascade Eatery,Caterer,Everett,ID,Puget Sound,2025-10-30,Active,SR018
+C0497,Riverside Hotel,Institutional,Bellingham,OR,Inland Northwest,2024-10-26,Inactive,SR018
+C0498,Pine Tavern,Grocery,Everett,CA,Oregon Coast,2024-03-14,Active,SR001
+C0499,Fir Grill,Caterer,Spokane,ID,Seattle Metro,2023-03-12,Churned,SR010
+C0500,Seaside Grill,Institutional,Vancouver,OR,Seattle Metro,2024-03-30,Active,SR002
+C0501,Olympic Tavern,Grocery,Boise,OR,Puget Sound,2025-07-31,Active,SR010
+C0502,Alder House,Institutional,Tacoma,ID,Oregon Coast,2023-07-08,Active,SR006
+C0503,Alder Restaurant,Caterer,Olympia,WA,Northern California,2025-09-26,Inactive,SR013
+C0504,Seaside Foods,Specialty Market,Medford,WA,Portland Metro,2023-06-10,Active,SR001
+C0505,Lakeside Seafood,Grocery,Kirkland,WA,Puget Sound,2026-07-22,Active,SR018
+C0506,Cedar Cafe,Hotel,Portland,CA,Oregon Coast,2026-03-02,Active,SR017
+C0507,Tide Catering,Hotel,Spokane,ID,Seattle Metro,2023-07-04,Active,SR016
+C0508,Pine Catering,Grocery,Tacoma,CA,Inland Northwest,2026-03-16,Active,SR014
+C0509,Emerald Eatery,Hotel,Renton,CA,Northern California,2023-09-25,Active,SR007
+C0510,Cedar Cafe,Hotel,Tacoma,ID,Oregon Coast,2026-02-23,Active,SR011
+C0511,Riverside Hotel,Grocery,Bend,OR,Puget Sound,2026-03-25,Active,SR012
+C0512,Tide Kitchen,Grocery,Everett,OR,Oregon Coast,2026-05-01,Active,SR002
+C0513,Northshore Bistro,Institutional,Tacoma,WA,Northern California,2024-04-23,Active,SR002
+C0514,Olympic Lodge,Restaurant,Bellingham,WA,Puget Sound,2024-05-12,Churned,SR015
+C0515,Sound Eatery,Hotel,Salem,ID,Inland Northwest,2025-08-22,Active,SR016
+C0516,Olympic Grill,Specialty Market,Kirkland,WA,Puget Sound,2026-06-29,Active,SR006
+C0517,Fir Tavern,Restaurant,Everett,WA,Seattle Metro,2023-05-04,Active,SR013
+C0518,Northshore Restaurant,Restaurant,Olympia,CA,Portland Metro,2026-09-14,Active,SR013
+C0519,Coastal Grocery,Specialty Market,Beaverton,WA,Portland Metro,2025-11-07,Churned,SR007
+C0520,Pine Grill,Restaurant,Boise,ID,Puget Sound,2025-10-22,Churned,SR016
+C0521,Harbor Foods,Institutional,Bend,ID,Northern California,2025-03-16,Active,SR010
+C0522,Cedar Tavern,Restaurant,Vancouver,CA,Seattle Metro,2024-04-28,Churned,SR018
+C0523,Seaside Catering,Institutional,Spokane,WA,Northern California,2024-07-27,Active,SR013
+C0524,Fir Cafe,Specialty Market,Boise,OR,Oregon Coast,2025-12-02,Churned,SR010
+C0525,Pine Bistro,Hotel,Spokane,OR,Portland Metro,2026-05-24,Active,SR010
+C0526,Riverside Bistro,Institutional,Eugene,ID,Seattle Metro,2025-12-08,Inactive,SR018
+C0527,Coastal Kitchen,Grocery,Spokane,WA,Puget Sound,2025-12-27,Churned,SR014
+C0528,Wharf Bistro,Hotel,Bellevue,OR,Portland Metro,2025-04-22,Active,SR001
+C0529,Fir Diner,Caterer,Boise,OR,Portland Metro,2026-06-07,Active,SR001
+C0530,Emerald Bistro,Caterer,Renton,ID,Portland Metro,2025-01-05,Active,SR013
+C0531,Cascade House,Hotel,Portland,CA,Seattle Metro,2025-10-03,Active,SR009
+C0532,Sound House,Restaurant,Eugene,CA,Inland Northwest,2025-04-25,Active,SR016
+C0533,Pier Hotel,Specialty Market,Portland,CA,Northern California,2024-10-27,Inactive,SR011
+C0534,Alder Bar & Grill,Caterer,Kirkland,WA,Inland Northwest,2025-03-18,Active,SR004
+C0535,Bayview Cafe,Caterer,Beaverton,CA,Northern California,2025-07-13,Active,SR002
+C0536,Bayview House,Grocery,Everett,CA,Puget Sound,2026-02-16,Active,SR010
+C0537,Tide Bar & Grill,Restaurant,Kirkland,OR,Oregon Coast,2025-08-02,Active,SR015
+C0538,Coastal Kitchen,Caterer,Beaverton,OR,Oregon Coast,2023-07-05,Active,SR014
+C0539,Cascade Inn,Caterer,Salem,CA,Seattle Metro,2024-10-24,Active,SR009
+C0540,Cascade Restaurant,Restaurant,Bellevue,CA,Northern California,2024-10-25,Active,SR012
+C0541,Lakeside Club,Caterer,Eugene,CA,Inland Northwest,2023-06-24,Active,SR013
+C0542,Seaside Diner,Institutional,Spokane,OR,Portland Metro,2023-03-31,Active,SR006
+C0543,Tide Inn,Grocery,Eugene,WA,Portland Metro,2023-04-16,Active,SR007
+C0544,Wharf Grill,Specialty Market,Renton,CA,Inland Northwest,2023-01-08,Active,SR001
+C0545,Pier House,Caterer,Renton,CA,Oregon Coast,2026-05-30,Inactive,SR015
+C0546,Harbor Cafe,Caterer,Vancouver,OR,Seattle Metro,2023-06-12,Active,SR006
+C0547,Northshore Seafood,Hotel,Portland,ID,Puget Sound,2023-10-31,Active,SR003
+C0548,Cascade Kitchen,Institutional,Olympia,OR,Oregon Coast,2023-04-11,Active,SR012
+C0549,Tide Grocery,Grocery,Redding,WA,Oregon Coast,2023-03-15,Active,SR018
+C0550,Olympic Restaurant,Institutional,Vancouver,ID,Inland Northwest,2023-05-13,Active,SR014
+C0551,Sound Bar & Grill,Restaurant,Bellevue,WA,Oregon Coast,2025-12-10,Active,SR010
+C0552,Seaside Tavern,Caterer,Bend,OR,Inland Northwest,2025-05-24,Active,SR016
+C0553,Emerald Resort,Hotel,Boise,ID,Portland Metro,2025-11-30,Active,SR001
+C0554,Coastal House,Caterer,Medford,CA,Seattle Metro,2023-08-31,Active,SR011
+C0555,Sound Grill,Institutional,Salem,ID,Puget Sound,2024-12-17,Active,SR003
+C0556,Pine Grocery,Restaurant,Bellevue,ID,Puget Sound,2024-09-22,Active,SR013
+C0557,Harbor Kitchen,Hotel,Bellingham,ID,Northern California,2026-03-11,Active,SR016
+C0558,Olympic Resort,Hotel,Everett,ID,Oregon Coast,2025-08-29,Active,SR014
+C0559,Tide Diner,Institutional,Bellingham,WA,Portland Metro,2023-04-25,Inactive,SR011
+C0560,Olympic Tavern,Restaurant,Bellingham,CA,Northern California,2024-12-25,Active,SR018
+C0561,Lakeside Kitchen,Caterer,Bellevue,ID,Northern California,2023-12-06,Active,SR011
+C0562,Pacific Resort,Hotel,Bend,CA,Puget Sound,2023-03-06,Active,SR007
+C0563,Coastal Foods,Restaurant,Salem,WA,Oregon Coast,2025-12-11,Active,SR017
+C0564,Cedar Bistro,Hotel,Bellingham,CA,Northern California,2023-02-21,Active,SR017
+C0565,Olympic Restaurant,Caterer,Spokane,OR,Northern California,2024-09-27,Active,SR002
+C0566,Cedar Restaurant,Restaurant,Olympia,WA,Northern California,2025-07-29,Active,SR003
+C0567,Bayview Restaurant,Caterer,Olympia,WA,Inland Northwest,2024-11-13,Active,SR010
+C0568,Seaside House,Hotel,Olympia,ID,Inland Northwest,2026-08-01,Inactive,SR011
+C0569,Wharf Bistro,Hotel,Vancouver,WA,Seattle Metro,2025-06-22,Active,SR018
+C0570,Pine Foods,Caterer,Bellingham,ID,Portland Metro,2025-11-18,Active,SR010
+C0571,Pacific Lodge,Caterer,Bellingham,CA,Seattle Metro,2026-03-21,Active,SR005
+C0572,Bayview Restaurant,Specialty Market,Portland,WA,Oregon Coast,2023-03-01,Active,SR013
+C0573,Alder Inn,Caterer,Bend,ID,Puget Sound,2024-01-02,Active,SR007
+C0574,Pacific Inn,Caterer,Spokane,WA,Northern California,2026-10-05,Active,SR015
+C0575,Mountain View Resort,Hotel,Boise,OR,Inland Northwest,2023-07-19,Active,SR009
+C0576,Seaside Grocery,Specialty Market,Renton,WA,Seattle Metro,2025-01-14,Active,SR016
+C0577,Mountain View Kitchen,Grocery,Bend,OR,Inland Northwest,2023-08-20,Active,SR004
+C0578,Coastal Grocery,Caterer,Tacoma,ID,Inland Northwest,2025-04-10,Active,SR015
+C0579,Pier Bar & Grill,Hotel,Beaverton,OR,Oregon Coast,2025-03-31,Active,SR013
+C0580,Alder Hotel,Specialty Market,Bellingham,OR,Portland Metro,2023-05-16,Active,SR003
+C0581,Coastal Diner,Caterer,Everett,ID,Inland Northwest,2026-03-21,Inactive,SR004
+C0582,Lakeside Market,Caterer,Bellevue,CA,Puget Sound,2025-06-30,Active,SR016
+C0583,Pacific House,Hotel,Seattle,OR,Northern California,2026-08-13,Active,SR005
+C0584,Lakeside Bar & Grill,Caterer,Everett,OR,Portland Metro,2025-07-16,Active,SR011
+C0585,Tide Hotel,Institutional,Bend,WA,Inland Northwest,2024-09-05,Active,SR001
+C0586,Lakeside Bistro,Grocery,Portland,ID,Inland Northwest,2026-06-06,Churned,SR002
+C0587,Northshore Restaurant,Grocery,Seattle,OR,Oregon Coast,2023-01-02,Active,SR013
+C0588,Lakeside Catering,Specialty Market,Medford,OR,Northern California,2026-07-04,Active,SR006
+C0589,Pine Catering,Grocery,Medford,OR,Puget Sound,2025-08-30,Active,SR005
+C0590,Harbor Bistro,Institutional,Renton,CA,Portland Metro,2023-10-03,Active,SR003
+C0591,Riverside Inn,Institutional,Medford,OR,Oregon Coast,2023-10-09,Active,SR017
+C0592,Mountain View Catering,Grocery,Boise,OR,Oregon Coast,2025-05-18,Active,SR001
+C0593,Pier Club,Grocery,Medford,ID,Seattle Metro,2026-03-29,Active,SR002
+C0594,Northshore Restaurant,Caterer,Renton,WA,Portland Metro,2026-03-09,Active,SR017
+C0595,Pacific Club,Caterer,Tacoma,OR,Oregon Coast,2024-07-26,Active,SR003
+C0596,Alder Lodge,Caterer,Portland,ID,Inland Northwest,2026-11-01,Active,SR001
+C0597,Emerald Diner,Institutional,Bellingham,CA,Puget Sound,2025-08-18,Active,SR010
+C0598,Fir Lodge,Institutional,Vancouver,WA,Northern California,2024-08-15,Active,SR016
+C0599,Bayview Lodge,Institutional,Seattle,ID,Oregon Coast,2026-03-30,Active,SR003
+C0600,Wharf Tavern,Hotel,Vancouver,ID,Puget Sound,2023-09-17,Active,SR001
+C0601,Alder Bistro,Institutional,Everett,ID,Portland Metro,2023-08-17,Active,SR009
+C0602,Cedar Seafood,Grocery,Tacoma,OR,Inland Northwest,2024-04-28,Active,SR005
+C0603,Riverside Catering,Hotel,Everett,OR,Portland Metro,2025-10-12,Active,SR012
+C0604,Coastal Seafood,Hotel,Everett,CA,Oregon Coast,2023-04-22,Active,SR010
+C0605,Pine Cafe,Specialty Market,Redding,CA,Puget Sound,2025-09-02,Active,SR005
+C0606,Harbor Lodge,Specialty Market,Redding,ID,Inland Northwest,2025-12-22,Inactive,SR002
+C0607,Northshore Hotel,Caterer,Vancouver,ID,Puget Sound,2023-07-19,Inactive,SR009
+C0608,Alder Catering,Specialty Market,Boise,OR,Inland Northwest,2023-07-21,Active,SR011
+C0609,Cascade Grocery,Caterer,Seattle,WA,Seattle Metro,2026-10-19,Active,SR001
+C0610,Coastal Inn,Grocery,Boise,ID,Puget Sound,2025-04-22,Active,SR007
+C0611,Pacific Seafood,Caterer,Salem,WA,Northern California,2023-03-11,Active,SR004
+C0612,Olympic Catering,Institutional,Eugene,WA,Northern California,2023-06-26,Inactive,SR006
+C0613,Pacific Inn,Grocery,Medford,ID,Puget Sound,2024-06-02,Active,SR006
+C0614,Bayview Catering,Specialty Market,Bellingham,WA,Puget Sound,2023-06-01,Active,SR009
+C0615,Emerald House,Caterer,Redding,OR,Northern California,2023-12-31,Active,SR016
+C0616,Riverside House,Caterer,Bellevue,CA,Northern California,2023-08-11,Active,SR009
+C0617,Pacific Diner,Institutional,Vancouver,CA,Seattle Metro,2023-07-31,Active,SR016
+C0618,Harbor Seafood,Institutional,Redding,ID,Portland Metro,2023-11-01,Active,SR011
+C0619,Cedar Resort,Specialty Market,Medford,CA,Northern California,2025-03-12,Active,SR003
+C0620,Lakeside Resort,Restaurant,Beaverton,ID,Puget Sound,2026-01-11,Active,SR010
+C0621,Pacific Foods,Caterer,Bellingham,WA,Oregon Coast,2025-03-31,Active,SR010
+C0622,Pine Seafood,Specialty Market,Salem,ID,Northern California,2026-08-19,Active,SR013
+C0623,Northshore Resort,Restaurant,Everett,OR,Portland Metro,2023-08-07,Active,SR002
+C0624,Alder Cafe,Specialty Market,Redding,WA,Inland Northwest,2024-01-31,Active,SR010
+C0625,Mountain View Grill,Restaurant,Bellingham,WA,Puget Sound,2025-10-20,Active,SR002
+C0626,Cedar Inn,Institutional,Beaverton,OR,Northern California,2025-04-10,Active,SR008
+C0627,Olympic Resort,Institutional,Seattle,CA,Inland Northwest,2023-05-28,Active,SR002
+C0628,Olympic Grill,Hotel,Portland,ID,Seattle Metro,2024-05-12,Active,SR015
+C0629,Alder Market,Restaurant,Bellevue,CA,Inland Northwest,2026-06-05,Active,SR008
+C0630,Riverside Grocery,Institutional,Redding,ID,Seattle Metro,2023-05-10,Active,SR018
+C0631,Sound Seafood,Caterer,Eugene,ID,Seattle Metro,2023-10-09,Active,SR004
+C0632,Riverside Kitchen,Institutional,Bend,OR,Oregon Coast,2024-07-14,Active,SR008
+C0633,Coastal Bar & Grill,Specialty Market,Eugene,WA,Oregon Coast,2026-04-06,Active,SR003
+C0634,Pacific Diner,Grocery,Medford,CA,Northern California,2023-01-14,Active,SR005
+C0635,Wharf Club,Specialty Market,Medford,OR,Portland Metro,2024-02-27,Active,SR002
+C0636,Emerald Bar & Grill,Restaurant,Olympia,ID,Oregon Coast,2026-05-06,Active,SR001
+C0637,Coastal Club,Restaurant,Bend,OR,Oregon Coast,2026-02-16,Active,SR007
+C0638,Coastal Bistro,Institutional,Renton,CA,Portland Metro,2024-07-20,Active,SR006
+C0639,Bayview Foods,Grocery,Salem,CA,Puget Sound,2026-10-04,Churned,SR011
+C0640,Mountain View Seafood,Restaurant,Portland,OR,Portland Metro,2026-06-17,Active,SR001
+C0641,Pacific Cafe,Institutional,Everett,ID,Oregon Coast,2025-09-20,Active,SR007
+C0642,Pier Restaurant,Grocery,Boise,WA,Portland Metro,2026-10-18,Inactive,SR014
+C0643,Pier Market,Specialty Market,Renton,WA,Oregon Coast,2024-02-14,Active,SR005
+C0644,Mountain View Kitchen,Specialty Market,Bend,OR,Oregon Coast,2024-03-18,Churned,SR007
+C0645,Wharf House,Grocery,Spokane,WA,Northern California,2026-07-18,Active,SR002
+C0646,Mountain View Inn,Specialty Market,Eugene,ID,Portland Metro,2024-07-28,Active,SR010
+C0647,Fir Kitchen,Caterer,Beaverton,OR,Seattle Metro,2026-05-21,Active,SR014
+C0648,Sound Diner,Specialty Market,Everett,ID,Seattle Metro,2025-12-04,Active,SR014
+C0649,Riverside Diner,Hotel,Spokane,WA,Oregon Coast,2024-05-20,Active,SR002
+C0650,Cedar Seafood,Specialty Market,Kirkland,CA,Oregon Coast,2023-03-24,Churned,SR004
+C0651,Pacific Eatery,Restaurant,Medford,OR,Portland Metro,2025-07-15,Active,SR012
+C0652,Pacific Grill,Specialty Market,Olympia,OR,Northern California,2024-08-28,Active,SR015
+C0653,Harbor Inn,Specialty Market,Spokane,CA,Portland Metro,2026-03-14,Active,SR012
+C0654,Harbor Market,Specialty Market,Bellingham,WA,Puget Sound,2026-07-07,Active,SR014
+C0655,Fir Eatery,Caterer,Salem,WA,Inland Northwest,2024-07-06,Active,SR011
+C0656,Northshore Seafood,Restaurant,Redding,ID,Oregon Coast,2023-04-23,Active,SR002
+C0657,Pine Market,Caterer,Salem,OR,Puget Sound,2025-01-18,Active,SR008
+C0658,Emerald Diner,Institutional,Salem,OR,Puget Sound,2026-01-10,Active,SR012
+C0659,Riverside Tavern,Restaurant,Tacoma,ID,Puget Sound,2024-07-01,Active,SR015
+C0660,Coastal Resort,Institutional,Beaverton,ID,Oregon Coast,2025-09-22,Active,SR012
+C0661,Pacific House,Specialty Market,Tacoma,WA,Oregon Coast,2026-10-10,Churned,SR006
+C0662,Pacific Restaurant,Hotel,Vancouver,WA,Northern California,2024-08-13,Churned,SR005
+C0663,Sound Club,Institutional,Seattle,ID,Oregon Coast,2025-10-13,Active,SR018
+C0664,Riverside Inn,Institutional,Seattle,ID,Portland Metro,2023-09-28,Active,SR003
+C0665,Pier Club,Institutional,Bellingham,CA,Inland Northwest,2023-02-15,Inactive,SR011
+C0666,Seaside Resort,Caterer,Kirkland,CA,Oregon Coast,2026-09-04,Active,SR010
+C0667,Tide Kitchen,Grocery,Boise,CA,Puget Sound,2026-03-07,Active,SR010
+C0668,Tide Inn,Hotel,Eugene,ID,Portland Metro,2023-04-07,Active,SR006
+C0669,Cascade Cafe,Restaurant,Portland,ID,Inland Northwest,2026-09-26,Active,SR005
+C0670,Cascade House,Caterer,Portland,ID,Puget Sound,2025-06-21,Active,SR005
+C0671,Cascade Eatery,Grocery,Bellevue,WA,Oregon Coast,2025-02-02,Active,SR016
+C0672,Seaside Bistro,Restaurant,Beaverton,ID,Northern California,2023-10-25,Churned,SR010
+C0673,Alder Bistro,Caterer,Everett,ID,Northern California,2025-08-28,Inactive,SR004
+C0674,Olympic Eatery,Restaurant,Olympia,WA,Oregon Coast,2025-09-07,Inactive,SR008
+C0675,Seaside Seafood,Caterer,Salem,OR,Puget Sound,2025-07-02,Active,SR007
+C0676,Mountain View Market,Caterer,Redding,OR,Oregon Coast,2023-02-16,Active,SR011
+C0677,Bayview Foods,Specialty Market,Spokane,CA,Puget Sound,2026-05-20,Active,SR013
+C0678,Northshore Foods,Grocery,Everett,WA,Portland Metro,2025-02-02,Active,SR015
+C0679,Tide Kitchen,Institutional,Medford,CA,Portland Metro,2025-05-01,Active,SR003
+C0680,Emerald Club,Grocery,Tacoma,CA,Seattle Metro,2023-10-22,Active,SR001
+C0681,Wharf Hotel,Hotel,Beaverton,CA,Northern California,2025-04-18,Active,SR005
+C0682,Lakeside Lodge,Caterer,Renton,WA,Puget Sound,2024-02-13,Active,SR010
+C0683,Mountain View Cafe,Restaurant,Seattle,OR,Puget Sound,2025-10-08,Active,SR010
+C0684,Emerald Restaurant,Institutional,Olympia,CA,Portland Metro,2026-08-04,Inactive,SR016
+C0685,Coastal Tavern,Specialty Market,Tacoma,ID,Inland Northwest,2026-08-13,Active,SR016
+C0686,Wharf Resort,Institutional,Bellevue,ID,Inland Northwest,2026-03-04,Active,SR001
+C0687,Bayview Bistro,Grocery,Everett,OR,Puget Sound,2024-06-15,Active,SR006
+C0688,Riverside Foods,Restaurant,Olympia,ID,Inland Northwest,2023-04-19,Active,SR003
+C0689,Cascade Restaurant,Caterer,Eugene,ID,Puget Sound,2025-11-18,Active,SR010
+C0690,Northshore Restaurant,Caterer,Bend,OR,Seattle Metro,2024-07-09,Active,SR005
+C0691,Emerald Hotel,Grocery,Eugene,WA,Portland Metro,2025-11-27,Active,SR005
+C0692,Sound Eatery,Caterer,Kirkland,WA,Oregon Coast,2025-10-27,Active,SR015
+C0693,Olympic Grill,Specialty Market,Bend,ID,Northern California,2023-06-06,Active,SR012
+C0694,Fir Club,Grocery,Eugene,ID,Seattle Metro,2023-10-12,Active,SR004
+C0695,Olympic Cafe,Grocery,Spokane,OR,Portland Metro,2024-03-31,Active,SR003
+C0696,Coastal Market,Restaurant,Renton,CA,Seattle Metro,2025-05-20,Active,SR007
+C0697,Cedar Diner,Restaurant,Renton,WA,Puget Sound,2023-08-09,Active,SR002
+C0698,Harbor Restaurant,Restaurant,Salem,OR,Portland Metro,2023-05-16,Active,SR012
+C0699,Wharf Diner,Grocery,Bend,OR,Inland Northwest,2023-03-01,Active,SR008
+C0700,Coastal Diner,Restaurant,Kirkland,OR,Northern California,2025-10-31,Active,SR007
+C0701,Pine Grill,Institutional,Bellevue,OR,Inland Northwest,2024-07-31,Active,SR016
+C0702,Cascade Inn,Institutional,Bellevue,OR,Puget Sound,2025-01-20,Active,SR013
+C0703,Pier Hotel,Restaurant,Bellingham,WA,Oregon Coast,2025-05-18,Active,SR004
+C0704,Northshore Lodge,Caterer,Portland,WA,Puget Sound,2025-11-30,Active,SR016
+C0705,Mountain View Bar & Grill,Institutional,Olympia,CA,Portland Metro,2023-08-25,Active,SR018
+C0706,Riverside House,Restaurant,Renton,ID,Portland Metro,2025-04-14,Active,SR001
+C0707,Coastal Catering,Specialty Market,Kirkland,WA,Seattle Metro,2026-10-12,Active,SR005
+C0708,Alder Restaurant,Institutional,Eugene,WA,Puget Sound,2025-03-19,Active,SR007
+C0709,Lakeside Restaurant,Hotel,Medford,CA,Puget Sound,2024-11-24,Active,SR009
+C0710,Northshore Resort,Institutional,Redding,CA,Inland Northwest,2026-08-11,Churned,SR009
+C0711,Coastal Restaurant,Grocery,Renton,CA,Portland Metro,2023-10-29,Active,SR005
+C0712,Bayview Market,Specialty Market,Seattle,OR,Oregon Coast,2023-03-02,Active,SR011
+C0713,Fir Restaurant,Restaurant,Kirkland,CA,Oregon Coast,2023-11-09,Active,SR007
+C0714,Emerald Club,Grocery,Beaverton,ID,Inland Northwest,2024-08-24,Active,SR018
+C0715,Bayview Hotel,Restaurant,Redding,CA,Puget Sound,2023-02-06,Churned,SR013
+C0716,Bayview Kitchen,Caterer,Olympia,OR,Oregon Coast,2025-06-25,Active,SR014
+C0717,Lakeside Resort,Restaurant,Renton,CA,Oregon Coast,2023-10-03,Active,SR018
+C0718,Lakeside Tavern,Specialty Market,Redding,ID,Puget Sound,2023-11-17,Active,SR011
+C0719,Bayview Bistro,Grocery,Bend,WA,Northern California,2023-05-06,Active,SR011
+C0720,Northshore Foods,Specialty Market,Bend,WA,Northern California,2025-02-18,Active,SR008
+C0721,Tide Diner,Restaurant,Tacoma,ID,Seattle Metro,2024-05-22,Active,SR011
+C0722,Seaside Seafood,Specialty Market,Medford,CA,Puget Sound,2023-12-14,Active,SR001
+C0723,Seaside Catering,Caterer,Redding,ID,Inland Northwest,2025-08-19,Active,SR004
+C0724,Sound Grocery,Specialty Market,Kirkland,ID,Portland Metro,2025-09-27,Active,SR010
+C0725,Sound Resort,Institutional,Tacoma,OR,Puget Sound,2025-01-14,Churned,SR009
+C0726,Alder Catering,Hotel,Tacoma,WA,Inland Northwest,2023-04-08,Active,SR011
+C0727,Cedar Resort,Specialty Market,Salem,ID,Seattle Metro,2024-07-13,Active,SR010
+C0728,Riverside Eatery,Grocery,Salem,CA,Oregon Coast,2025-10-30,Active,SR009
+C0729,Pine Kitchen,Restaurant,Kirkland,OR,Inland Northwest,2026-07-03,Active,SR016
+C0730,Mountain View Tavern,Institutional,Beaverton,CA,Inland Northwest,2024-03-12,Active,SR002
+C0731,Mountain View Bistro,Hotel,Spokane,ID,Oregon Coast,2025-12-05,Active,SR014
+C0732,Pacific House,Specialty Market,Vancouver,ID,Northern California,2024-10-14,Inactive,SR006
+C0733,Pier Catering,Hotel,Bellevue,OR,Portland Metro,2024-06-09,Active,SR001
+C0734,Tide Inn,Specialty Market,Beaverton,CA,Oregon Coast,2024-05-17,Active,SR002
+C0735,Olympic Grill,Grocery,Vancouver,OR,Northern California,2024-02-18,Active,SR002
+C0736,Bayview Market,Grocery,Olympia,WA,Oregon Coast,2025-09-22,Active,SR012
+C0737,Pacific Catering,Institutional,Spokane,OR,Seattle Metro,2026-10-07,Active,SR017
+C0738,Alder Club,Grocery,Renton,WA,Portland Metro,2023-09-05,Active,SR004
+C0739,Alder Catering,Institutional,Boise,CA,Portland Metro,2024-10-03,Active,SR005
+C0740,Wharf Inn,Specialty Market,Vancouver,WA,Oregon Coast,2023-08-07,Active,SR018
+C0741,Coastal Grocery,Caterer,Medford,CA,Northern California,2025-02-06,Active,SR008
+C0742,Olympic Foods,Specialty Market,Bend,ID,Seattle Metro,2024-07-22,Inactive,SR002
+C0743,Bayview Cafe,Grocery,Beaverton,CA,Puget Sound,2026-09-18,Active,SR012
+C0744,Pier Inn,Specialty Market,Seattle,CA,Puget Sound,2023-09-07,Active,SR010
+C0745,Pier Lodge,Hotel,Eugene,CA,Northern California,2023-07-04,Churned,SR011
+C0746,Bayview Tavern,Restaurant,Renton,CA,Northern California,2026-08-12,Active,SR014
+C0747,Coastal Kitchen,Institutional,Vancouver,WA,Puget Sound,2024-11-12,Active,SR014
+C0748,Pine Grocery,Specialty Market,Seattle,WA,Northern California,2026-05-18,Active,SR006
+C0749,Olympic Grill,Specialty Market,Salem,ID,Puget Sound,2026-07-14,Active,SR003
+C0750,Cedar Bistro,Caterer,Medford,ID,Oregon Coast,2023-08-15,Active,SR016
+C0751,Alder Grocery,Grocery,Salem,WA,Oregon Coast,2023-10-01,Active,SR012
+C0752,Lakeside Diner,Hotel,Seattle,WA,Inland Northwest,2024-01-08,Active,SR008
+C0753,Sound Tavern,Institutional,Eugene,WA,Oregon Coast,2023-07-02,Churned,SR014
+C0754,Pacific Foods,Hotel,Bellevue,WA,Northern California,2026-05-14,Active,SR017
+C0755,Mountain View Resort,Restaurant,Boise,OR,Portland Metro,2025-06-10,Active,SR009
+C0756,Lakeside Bistro,Specialty Market,Salem,OR,Puget Sound,2024-08-12,Active,SR007
+C0757,Olympic Grill,Grocery,Vancouver,OR,Inland Northwest,2025-05-06,Active,SR015
+C0758,Mountain View Market,Restaurant,Renton,OR,Puget Sound,2024-05-23,Active,SR013
+C0759,Riverside Bar & Grill,Grocery,Tacoma,WA,Inland Northwest,2024-03-10,Active,SR002
+C0760,Pier Resort,Grocery,Portland,WA,Puget Sound,2023-04-17,Active,SR017
+C0761,Lakeside Foods,Hotel,Beaverton,WA,Inland Northwest,2026-06-23,Active,SR006
+C0762,Emerald Grocery,Specialty Market,Spokane,WA,Puget Sound,2024-06-17,Active,SR017
+C0763,Coastal Grocery,Restaurant,Spokane,CA,Puget Sound,2025-06-05,Active,SR012
+C0764,Wharf Bar & Grill,Grocery,Kirkland,ID,Oregon Coast,2025-05-30,Active,SR006
+C0765,Emerald Bistro,Caterer,Everett,WA,Portland Metro,2024-10-08,Active,SR005
+C0766,Bayview Resort,Grocery,Eugene,CA,Oregon Coast,2023-04-22,Active,SR004
+C0767,Northshore Eatery,Specialty Market,Everett,CA,Seattle Metro,2025-10-10,Active,SR005
+C0768,Sound Lodge,Hotel,Eugene,ID,Inland Northwest,2023-09-11,Active,SR007
+C0769,Harbor Club,Caterer,Eugene,CA,Seattle Metro,2026-04-10,Churned,SR008
+C0770,Seaside Grill,Grocery,Bellevue,CA,Puget Sound,2025-10-17,Active,SR004
+C0771,Pacific Inn,Institutional,Renton,CA,Northern California,2024-10-24,Active,SR009
+C0772,Seaside Seafood,Institutional,Everett,ID,Northern California,2026-05-01,Active,SR005
+C0773,Tide Grocery,Restaurant,Tacoma,CA,Seattle Metro,2024-03-08,Inactive,SR013
+C0774,Lakeside Market,Restaurant,Salem,OR,Oregon Coast,2024-06-06,Active,SR013
+C0775,Olympic Restaurant,Grocery,Renton,CA,Northern California,2024-08-06,Active,SR010
+C0776,Coastal Foods,Caterer,Salem,CA,Oregon Coast,2026-05-20,Active,SR013
+C0777,Fir Hotel,Restaurant,Medford,ID,Inland Northwest,2025-09-02,Active,SR006
+C0778,Pacific Seafood,Caterer,Bellingham,CA,Northern California,2025-06-08,Active,SR008
+C0779,Olympic Resort,Caterer,Kirkland,WA,Puget Sound,2026-08-19,Active,SR015
+C0780,Emerald Lodge,Hotel,Spokane,ID,Portland Metro,2025-06-14,Active,SR017
+C0781,Bayview Eatery,Restaurant,Portland,WA,Inland Northwest,2025-05-25,Active,SR014
+C0782,Alder Tavern,Grocery,Vancouver,WA,Inland Northwest,2025-04-25,Active,SR001
+C0783,Mountain View Kitchen,Hotel,Redding,WA,Seattle Metro,2023-08-22,Active,SR014
+C0784,Mountain View Inn,Caterer,Vancouver,ID,Portland Metro,2024-09-01,Active,SR007
+C0785,Fir Tavern,Institutional,Bellevue,CA,Inland Northwest,2024-01-15,Active,SR001
+C0786,Harbor Kitchen,Institutional,Renton,CA,Northern California,2023-01-12,Active,SR013
+C0787,Fir Resort,Grocery,Bend,CA,Puget Sound,2026-09-09,Churned,SR003
+C0788,Sound Restaurant,Restaurant,Salem,WA,Portland Metro,2023-09-14,Active,SR016
+C0789,Pier Hotel,Institutional,Beaverton,OR,Seattle Metro,2026-08-21,Active,SR010
+C0790,Riverside Grill,Restaurant,Eugene,OR,Northern California,2025-08-07,Active,SR015
+C0791,Mountain View Diner,Hotel,Salem,ID,Inland Northwest,2025-09-20,Active,SR013
+C0792,Coastal Hotel,Specialty Market,Renton,ID,Seattle Metro,2023-04-15,Active,SR016
+C0793,Alder Bar & Grill,Institutional,Renton,OR,Northern California,2025-03-29,Active,SR002
+C0794,Alder Grocery,Caterer,Tacoma,ID,Northern California,2025-12-17,Active,SR014
+C0795,Fir Foods,Specialty Market,Medford,WA,Portland Metro,2025-08-27,Active,SR010
+C0796,Mountain View Cafe,Caterer,Boise,ID,Inland Northwest,2024-01-29,Active,SR015
+C0797,Lakeside Hotel,Institutional,Bend,CA,Portland Metro,2023-09-26,Inactive,SR007
+C0798,Pacific Resort,Hotel,Eugene,OR,Portland Metro,2024-08-01,Active,SR016
+C0799,Emerald Lodge,Hotel,Salem,WA,Seattle Metro,2023-07-26,Active,SR012
+C0800,Cascade Kitchen,Caterer,Portland,WA,Puget Sound,2024-06-18,Active,SR014
+C0801,Coastal Eatery,Hotel,Renton,ID,Puget Sound,2023-08-22,Active,SR012
+C0802,Pine Tavern,Hotel,Kirkland,WA,Northern California,2023-04-06,Active,SR002
+C0803,Coastal Restaurant,Caterer,Bellevue,WA,Inland Northwest,2025-06-15,Active,SR004
+C0804,Sound Foods,Hotel,Olympia,CA,Inland Northwest,2023-12-09,Active,SR016
+C0805,Northshore Grocery,Hotel,Bellevue,OR,Oregon Coast,2023-07-23,Active,SR014
+C0806,Emerald Grocery,Grocery,Kirkland,OR,Seattle Metro,2023-01-14,Active,SR009
+C0807,Riverside Foods,Institutional,Boise,OR,Inland Northwest,2025-02-01,Active,SR014
+C0808,Riverside Hotel,Specialty Market,Everett,ID,Seattle Metro,2024-04-12,Active,SR015
+C0809,Cedar Market,Restaurant,Bellingham,ID,Oregon Coast,2023-10-26,Active,SR006
+C0810,Bayview Bistro,Caterer,Portland,ID,Oregon Coast,2025-06-07,Active,SR013
+C0811,Tide Grocery,Grocery,Seattle,ID,Inland Northwest,2026-10-26,Active,SR005
+C0812,Sound Eatery,Caterer,Everett,ID,Northern California,2025-04-07,Active,SR013
+C0813,Pacific Seafood,Caterer,Bellingham,CA,Northern California,2024-02-09,Inactive,SR005
+C0814,Tide House,Restaurant,Kirkland,ID,Inland Northwest,2025-12-01,Churned,SR011
+C0815,Harbor Eatery,Caterer,Vancouver,OR,Puget Sound,2026-07-25,Active,SR014
+C0816,Bayview Foods,Grocery,Kirkland,ID,Seattle Metro,2025-10-31,Active,SR002
+C0817,Mountain View Lodge,Caterer,Seattle,CA,Puget Sound,2026-08-26,Churned,SR008
+C0818,Pine Bar & Grill,Hotel,Bend,ID,Puget Sound,2026-04-06,Active,SR005
+C0819,Pier Restaurant,Grocery,Kirkland,OR,Puget Sound,2025-02-12,Active,SR015
+C0820,Riverside Hotel,Restaurant,Tacoma,WA,Oregon Coast,2023-07-20,Active,SR005
+C0821,Pacific Foods,Institutional,Kirkland,CA,Inland Northwest,2025-09-02,Active,SR018
+C0822,Wharf Diner,Specialty Market,Medford,CA,Northern California,2025-11-28,Active,SR016
+C0823,Olympic Club,Hotel,Renton,CA,Portland Metro,2025-05-03,Inactive,SR017
+C0824,Sound Inn,Specialty Market,Portland,OR,Inland Northwest,2025-12-19,Active,SR012
+C0825,Riverside Restaurant,Restaurant,Bend,ID,Seattle Metro,2023-09-01,Active,SR017
+C0826,Tide Foods,Grocery,Olympia,CA,Seattle Metro,2023-11-10,Active,SR005
+C0827,Riverside Seafood,Grocery,Olympia,OR,Portland Metro,2023-10-19,Active,SR016
+C0828,Northshore Market,Restaurant,Medford,CA,Inland Northwest,2023-01-05,Active,SR010
+C0829,Seaside Catering,Specialty Market,Spokane,OR,Inland Northwest,2026-03-04,Active,SR015
+C0830,Olympic Grocery,Restaurant,Medford,CA,Portland Metro,2025-07-10,Active,SR013
+C0831,Mountain View Tavern,Institutional,Tacoma,OR,Northern California,2024-11-25,Active,SR001
+C0832,Tide Eatery,Institutional,Bellevue,WA,Portland Metro,2026-03-17,Active,SR018
+C0833,Alder Club,Hotel,Renton,WA,Seattle Metro,2026-03-27,Active,SR018
+C0834,Wharf House,Hotel,Everett,WA,Inland Northwest,2024-01-04,Churned,SR011
+C0835,Emerald Grill,Grocery,Medford,OR,Oregon Coast,2025-04-02,Active,SR001
+C0836,Wharf Market,Restaurant,Bellevue,OR,Puget Sound,2025-12-17,Active,SR005
+C0837,Pacific Bistro,Grocery,Medford,OR,Seattle Metro,2024-01-10,Active,SR011
+C0838,Bayview Lodge,Specialty Market,Bellevue,ID,Portland Metro,2024-01-07,Active,SR014
+C0839,Coastal Seafood,Hotel,Boise,OR,Oregon Coast,2024-10-25,Active,SR017
+C0840,Coastal Tavern,Restaurant,Bellingham,CA,Inland Northwest,2025-10-30,Active,SR014
+C0841,Riverside Cafe,Restaurant,Vancouver,WA,Portland Metro,2023-05-15,Active,SR018
+C0842,Tide Diner,Specialty Market,Everett,WA,Northern California,2026-08-27,Active,SR017
+C0843,Olympic Foods,Caterer,Eugene,OR,Inland Northwest,2024-02-21,Active,SR014
+C0844,Harbor Inn,Caterer,Olympia,OR,Seattle Metro,2026-02-10,Active,SR002
+C0845,Wharf Catering,Grocery,Salem,ID,Seattle Metro,2025-09-14,Active,SR006
+C0846,Tide Market,Specialty Market,Bellevue,OR,Northern California,2025-12-29,Active,SR018
+C0847,Sound Bar & Grill,Caterer,Bellingham,ID,Northern California,2024-07-26,Inactive,SR009
+C0848,Seaside Grocery,Hotel,Everett,ID,Seattle Metro,2025-07-16,Active,SR005
+C0849,Fir Resort,Restaurant,Seattle,OR,Oregon Coast,2026-08-16,Churned,SR018
+C0850,Pine Market,Institutional,Tacoma,WA,Northern California,2025-09-28,Active,SR015
+C0851,Lakeside Bar & Grill,Grocery,Redding,OR,Northern California,2026-10-08,Active,SR001
+C0852,Sound Inn,Restaurant,Boise,WA,Puget Sound,2023-09-13,Active,SR012
+C0853,Fir Lodge,Institutional,Boise,OR,Oregon Coast,2024-01-28,Active,SR012
+C0854,Fir House,Restaurant,Salem,CA,Seattle Metro,2023-03-17,Active,SR009
+C0855,Cascade Eatery,Hotel,Eugene,WA,Inland Northwest,2026-03-11,Active,SR005
+C0856,Alder Cafe,Caterer,Vancouver,OR,Northern California,2023-05-14,Active,SR001
+C0857,Wharf Eatery,Specialty Market,Seattle,CA,Northern California,2026-10-20,Active,SR002
+C0858,Riverside Tavern,Restaurant,Kirkland,CA,Oregon Coast,2024-10-23,Active,SR012
+C0859,Pier Seafood,Grocery,Medford,CA,Puget Sound,2025-11-25,Active,SR001
+C0860,Pacific Diner,Restaurant,Boise,CA,Seattle Metro,2025-03-13,Active,SR008
+C0861,Tide Market,Institutional,Bellevue,WA,Oregon Coast,2024-02-08,Active,SR014
+C0862,Seaside Tavern,Hotel,Bellevue,CA,Portland Metro,2023-02-19,Active,SR011
+C0863,Cedar Cafe,Restaurant,Everett,WA,Northern California,2023-04-22,Inactive,SR015
+C0864,Bayview Seafood,Specialty Market,Bellingham,WA,Portland Metro,2026-03-31,Active,SR002
+C0865,Fir Hotel,Restaurant,Bellevue,WA,Inland Northwest,2025-06-24,Active,SR002
+C0866,Lakeside Restaurant,Caterer,Medford,OR,Inland Northwest,2024-08-26,Inactive,SR001
+C0867,Riverside Bar & Grill,Caterer,Bellevue,ID,Northern California,2025-07-17,Active,SR001
+C0868,Alder House,Restaurant,Bellevue,WA,Inland Northwest,2025-07-18,Active,SR003
+C0869,Sound Diner,Hotel,Kirkland,ID,Puget Sound,2026-04-29,Active,SR014
+C0870,Mountain View Kitchen,Hotel,Spokane,WA,Seattle Metro,2025-09-12,Active,SR005
+C0871,Cedar Foods,Grocery,Beaverton,OR,Portland Metro,2024-09-30,Active,SR016
+C0872,Tide Foods,Restaurant,Kirkland,OR,Seattle Metro,2024-09-24,Active,SR008
+C0873,Pine Seafood,Specialty Market,Bend,OR,Portland Metro,2025-11-04,Active,SR007
+C0874,Emerald Inn,Caterer,Bellingham,ID,Inland Northwest,2023-05-21,Active,SR010
+C0875,Coastal Inn,Restaurant,Renton,OR,Seattle Metro,2025-05-07,Active,SR008
+C0876,Sound Cafe,Specialty Market,Bellingham,CA,Portland Metro,2024-04-16,Active,SR013
+C0877,Harbor Foods,Restaurant,Tacoma,ID,Seattle Metro,2024-01-13,Inactive,SR018
+C0878,Mountain View House,Institutional,Bend,WA,Seattle Metro,2023-08-24,Active,SR007
+C0879,Pier Tavern,Institutional,Eugene,ID,Inland Northwest,2024-02-10,Active,SR008
+C0880,Cascade Tavern,Restaurant,Seattle,OR,Oregon Coast,2024-01-01,Active,SR004
+C0881,Tide Inn,Hotel,Bend,ID,Northern California,2024-11-24,Churned,SR006
+C0882,Fir Hotel,Institutional,Tacoma,WA,Portland Metro,2025-12-15,Churned,SR005
+C0883,Lakeside Foods,Grocery,Medford,OR,Seattle Metro,2024-01-24,Active,SR007
+C0884,Olympic Grocery,Hotel,Portland,ID,Portland Metro,2026-01-01,Active,SR017
+C0885,Sound Market,Specialty Market,Tacoma,OR,Inland Northwest,2026-04-11,Inactive,SR013
+C0886,Northshore Resort,Caterer,Everett,OR,Puget Sound,2026-08-14,Active,SR012
+C0887,Emerald Resort,Grocery,Redding,WA,Portland Metro,2025-12-12,Active,SR008
+C0888,Pier Catering,Hotel,Olympia,CA,Oregon Coast,2024-02-20,Active,SR006
+C0889,Pacific Bistro,Restaurant,Olympia,CA,Inland Northwest,2025-02-05,Active,SR012
+C0890,Mountain View Club,Caterer,Bellingham,CA,Oregon Coast,2024-04-16,Active,SR015
+C0891,Emerald Grocery,Grocery,Redding,WA,Portland Metro,2025-06-04,Active,SR015
+C0892,Pacific Foods,Restaurant,Olympia,WA,Puget Sound,2024-04-23,Active,SR008
+C0893,Northshore Seafood,Caterer,Salem,ID,Portland Metro,2023-07-21,Active,SR011
+C0894,Wharf House,Institutional,Spokane,ID,Seattle Metro,2024-05-27,Active,SR010
+C0895,Lakeside Catering,Caterer,Seattle,CA,Northern California,2024-07-31,Inactive,SR017
+C0896,Pier Cafe,Institutional,Salem,CA,Portland Metro,2023-11-02,Inactive,SR017
+C0897,Mountain View Inn,Grocery,Tacoma,ID,Portland Metro,2026-04-17,Active,SR014
+C0898,Mountain View Eatery,Restaurant,Bend,OR,Inland Northwest,2025-05-05,Active,SR005
+C0899,Harbor Resort,Institutional,Bend,ID,Portland Metro,2024-09-17,Churned,SR014
+C0900,Lakeside Eatery,Grocery,Bellingham,WA,Inland Northwest,2025-05-21,Active,SR002
+C0901,Seaside Diner,Institutional,Redding,CA,Portland Metro,2023-10-12,Active,SR013
+C0902,Sound Resort,Restaurant,Bellingham,CA,Northern California,2023-05-11,Active,SR010
+C0903,Pine Kitchen,Restaurant,Renton,WA,Portland Metro,2023-07-10,Active,SR007
+C0904,Lakeside Lodge,Hotel,Boise,ID,Northern California,2023-05-23,Inactive,SR017
+C0905,Northshore Club,Restaurant,Eugene,ID,Oregon Coast,2023-05-24,Active,SR013
+C0906,Olympic Eatery,Specialty Market,Renton,WA,Oregon Coast,2023-11-18,Churned,SR007
+C0907,Tide Hotel,Institutional,Renton,OR,Inland Northwest,2023-09-24,Inactive,SR010
+C0908,Mountain View Tavern,Hotel,Seattle,OR,Oregon Coast,2026-04-18,Active,SR003
+C0909,Pier Club,Grocery,Renton,CA,Oregon Coast,2025-03-28,Active,SR002
+C0910,Mountain View Foods,Institutional,Olympia,CA,Inland Northwest,2023-07-06,Active,SR006
+C0911,Fir Hotel,Specialty Market,Redding,OR,Northern California,2025-04-30,Active,SR004
+C0912,Bayview Cafe,Hotel,Vancouver,ID,Northern California,2025-03-16,Active,SR003
+C0913,Riverside Eatery,Restaurant,Bend,WA,Seattle Metro,2024-03-20,Inactive,SR017
+C0914,Cascade Tavern,Hotel,Kirkland,WA,Oregon Coast,2024-10-29,Active,SR001
+C0915,Mountain View Catering,Grocery,Redding,OR,Oregon Coast,2023-05-30,Active,SR002
+C0916,Olympic Grocery,Institutional,Everett,CA,Oregon Coast,2023-01-22,Active,SR003
+C0917,Pier Inn,Hotel,Renton,ID,Portland Metro,2023-06-19,Active,SR006
+C0918,Cascade Lodge,Restaurant,Beaverton,CA,Portland Metro,2023-02-06,Active,SR003
+C0919,Wharf Bistro,Specialty Market,Bend,OR,Portland Metro,2026-10-07,Active,SR002
+C0920,Mountain View Seafood,Institutional,Kirkland,WA,Oregon Coast,2026-10-14,Active,SR010
+C0921,Harbor Seafood,Specialty Market,Salem,OR,Puget Sound,2025-06-28,Active,SR008
+C0922,Riverside Grill,Restaurant,Bellingham,OR,Northern California,2024-02-14,Active,SR003
+C0923,Coastal Kitchen,Institutional,Eugene,WA,Oregon Coast,2024-03-27,Churned,SR017
+C0924,Seaside Eatery,Institutional,Salem,OR,Inland Northwest,2023-08-09,Active,SR013
+C0925,Sound Restaurant,Grocery,Bellingham,OR,Seattle Metro,2025-05-26,Active,SR013
+C0926,Lakeside House,Specialty Market,Boise,WA,Northern California,2026-09-01,Active,SR009
+C0927,Bayview Market,Hotel,Medford,ID,Inland Northwest,2026-08-24,Active,SR016
+C0928,Alder Kitchen,Grocery,Bellevue,ID,Northern California,2023-07-28,Active,SR013
+C0929,Olympic Grocery,Hotel,Bellingham,CA,Seattle Metro,2026-10-20,Churned,SR011
+C0930,Alder Inn,Specialty Market,Kirkland,OR,Inland Northwest,2023-02-06,Active,SR001
+C0931,Coastal Lodge,Hotel,Medford,OR,Inland Northwest,2024-04-21,Active,SR003
+C0932,Emerald Lodge,Hotel,Spokane,CA,Portland Metro,2023-05-03,Active,SR002
+C0933,Fir Inn,Institutional,Bellingham,OR,Puget Sound,2024-05-02,Churned,SR011
+C0934,Bayview Club,Specialty Market,Olympia,WA,Portland Metro,2026-08-11,Active,SR011
+C0935,Pine Seafood,Institutional,Boise,OR,Inland Northwest,2024-12-02,Active,SR013
+C0936,Mountain View Grill,Restaurant,Renton,WA,Portland Metro,2025-12-03,Active,SR002
+C0937,Sound Bistro,Restaurant,Eugene,OR,Portland Metro,2026-07-23,Churned,SR017
+C0938,Mountain View Lodge,Hotel,Salem,OR,Oregon Coast,2023-06-10,Active,SR006
+C0939,Tide Diner,Specialty Market,Salem,ID,Oregon Coast,2026-05-25,Active,SR003
+C0940,Cascade Resort,Specialty Market,Medford,CA,Portland Metro,2025-01-06,Active,SR016
+C0941,Riverside Market,Grocery,Beaverton,OR,Inland Northwest,2023-02-10,Active,SR006
+C0942,Tide Inn,Grocery,Redding,CA,Seattle Metro,2024-06-10,Active,SR011
+C0943,Sound Bistro,Hotel,Seattle,WA,Inland Northwest,2023-10-07,Active,SR012
+C0944,Riverside Catering,Institutional,Bend,CA,Oregon Coast,2025-10-03,Active,SR010
+C0945,Pacific Hotel,Restaurant,Bellevue,CA,Inland Northwest,2026-08-05,Churned,SR006
+C0946,Wharf Foods,Caterer,Renton,ID,Northern California,2024-02-02,Active,SR002
+C0947,Riverside Cafe,Hotel,Renton,WA,Puget Sound,2026-08-26,Active,SR001
+C0948,Wharf Bar & Grill,Specialty Market,Spokane,ID,Portland Metro,2026-09-25,Active,SR006
+C0949,Pacific Catering,Specialty Market,Tacoma,OR,Oregon Coast,2023-01-26,Active,SR006
+C0950,Tide Club,Caterer,Redding,ID,Northern California,2025-05-24,Active,SR014

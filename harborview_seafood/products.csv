@@ -1,0 +1,181 @@
+product_id,product_name,category,unit_of_measure,cost_per_unit,list_price_per_unit,is_seasonal,msc_certified
+P001,Atlantic Salmon - Fresh,Finfish,case,21.63,31.85,False,True
+P002,Atlantic Salmon - Frozen,Finfish,lb,20.59,40.81,True,True
+P003,Atlantic Salmon - IQF,Finfish,lb,23.42,38.66,True,False
+P004,Pacific Salmon - Fresh,Finfish,each,9.5,16.38,False,True
+P005,Pacific Salmon - Frozen,Finfish,each,10.72,16.45,False,False
+P006,Pacific Salmon - IQF,Finfish,each,22.05,36.85,False,False
+P007,Cod - Fresh,Finfish,each,9.65,20.25,False,True
+P008,Cod - Frozen,Finfish,lb,22.26,44.43,False,True
+P009,Cod - IQF,Finfish,lb,23.11,38.52,False,False
+P010,Halibut - Fresh,Finfish,case,18.5,31.47,False,True
+P011,Halibut - Frozen,Finfish,each,20.49,29.42,False,False
+P012,Halibut - IQF,Finfish,case,7.12,11.93,True,False
+P013,Tuna - Fresh,Finfish,each,27.34,52.53,True,False
+P014,Tuna - Frozen,Finfish,lb,24.28,42.02,True,False
+P015,Tuna - IQF,Finfish,each,22.42,39.34,True,False
+P016,Mahi Mahi - Fresh,Finfish,case,15.98,22.91,False,True
+P017,Mahi Mahi - Frozen,Finfish,lb,5.86,11.77,True,False
+P018,Mahi Mahi - IQF,Finfish,each,23.68,49.34,True,True
+P019,Rockfish - Fresh,Finfish,lb,20.0,41.2,False,False
+P020,Rockfish - Frozen,Finfish,each,27.16,55.59,False,True
+P021,Rockfish - IQF,Finfish,each,21.25,35.05,False,False
+P022,Lingcod - Fresh,Finfish,lb,14.8,25.73,True,True
+P023,Lingcod - Frozen,Finfish,each,6.0,8.19,True,True
+P024,Lingcod - IQF,Finfish,lb,4.67,8.78,True,True
+P025,Black Cod - Fresh,Finfish,lb,25.78,51.42,False,True
+P026,Black Cod - Frozen,Finfish,each,11.04,18.92,True,False
+P027,Black Cod - IQF,Finfish,case,10.21,17.41,True,True
+P028,Steelhead - Fresh,Finfish,case,6.78,11.34,False,False
+P029,Steelhead - Frozen,Finfish,each,24.8,34.49,False,True
+P030,Steelhead - IQF,Finfish,lb,5.92,11.23,True,True
+P031,Oysters - Fresh,Shellfish,case,8.97,15.13,True,False
+P032,Oysters - Frozen,Shellfish,lb,15.37,30.83,False,True
+P033,Oysters - IQF,Shellfish,lb,5.69,11.95,True,True
+P034,Clams - Fresh,Shellfish,lb,8.41,14.42,False,True
+P035,Clams - Frozen,Shellfish,case,8.37,11.31,False,False
+P036,Clams - IQF,Shellfish,each,11.2,20.97,False,False
+P037,Mussels - Fresh,Shellfish,lb,8.14,12.8,False,True
+P038,Mussels - Frozen,Shellfish,each,22.08,30.75,False,True
+P039,Mussels - IQF,Shellfish,lb,5.84,10.11,True,True
+P040,Scallops - Fresh,Shellfish,lb,20.37,31.09,False,True
+P041,Scallops - Frozen,Shellfish,lb,18.1,24.97,False,False
+P042,Scallops - IQF,Shellfish,each,26.47,39.79,False,True
+P043,Geoduck - Fresh,Shellfish,each,10.74,15.55,False,False
+P044,Geoduck - Frozen,Shellfish,lb,11.93,22.83,True,False
+P045,Geoduck - IQF,Shellfish,lb,19.1,33.85,True,True
+P046,Dungeness Crab - Fresh,Crustacean,case,16.39,23.75,True,True
+P047,Dungeness Crab - Frozen,Crustacean,each,13.18,19.35,False,False
+P048,Dungeness Crab - IQF,Crustacean,each,18.87,39.45,False,True
+P049,King Crab - Fresh,Crustacean,each,20.19,35.65,True,True
+P050,King Crab - Frozen,Crustacean,each,10.71,21.61,False,True
+P051,King Crab - IQF,Crustacean,each,10.9,19.66,False,True
+P052,Shrimp - Fresh,Crustacean,each,20.66,41.11,False,False
+P053,Shrimp - Frozen,Crustacean,lb,25.78,51.16,False,False
+P054,Shrimp - IQF,Crustacean,case,23.99,33.18,True,False
+P055,Lobster - Fresh,Crustacean,each,8.3,13.96,False,True
+P056,Lobster - Frozen,Crustacean,each,7.13,14.68,True,True
+P057,Lobster - IQF,Crustacean,lb,24.11,43.08,False,True
+P058,Prawns - Fresh,Crustacean,lb,5.48,8.9,False,True
+P059,Prawns - Frozen,Crustacean,case,20.53,37.98,False,False
+P060,Prawns - IQF,Crustacean,lb,27.39,52.37,True,True
+P061,Smoked Salmon - Fresh,Smoked & Cured,each,25.21,34.5,False,False
+P062,Smoked Trout - Fresh,Smoked & Cured,lb,23.35,46.65,False,True
+P063,Lox - Fresh,Smoked & Cured,lb,23.0,32.91,False,True
+P064,Caviar - Fresh,Smoked & Cured,case,9.19,18.74,False,True
+P065,Smoked Black Cod - Fresh,Smoked & Cured,case,9.74,17.97,False,False
+P066,Fish Cakes - Fresh,Value Added,case,24.81,51.48,False,False
+P067,Crab Cakes - Fresh,Value Added,case,20.47,40.59,True,True
+P068,Seafood Chowder Base - Fresh,Value Added,each,25.11,38.82,False,True
+P069,Marinated Shrimp - Fresh,Value Added,each,7.05,11.82,False,False
+P070,Stuffed Clams - Fresh,Value Added,case,18.75,32.5,False,True
+P071,Dungeness Crab - Specialty,Crustacean,lb,19.18,26.87,False,True
+P072,Lobster - Specialty,Crustacean,lb,6.4,11.09,False,False
+P073,Seafood Chowder Base - Specialty,Value Added,lb,18.27,26.72,False,False
+P074,Seafood Chowder Base - Specialty,Value Added,lb,18.34,28.67,False,False
+P075,Crab Cakes - Specialty,Value Added,lb,8.84,15.31,False,False
+P076,Geoduck - Specialty,Shellfish,lb,16.38,26.26,False,True
+P077,Shrimp - Specialty,Crustacean,lb,9.2,16.49,False,False
+P078,Caviar - Specialty,Smoked & Cured,lb,13.84,20.85,False,False
+P079,Oysters - Specialty,Shellfish,lb,10.68,18.5,False,False
+P080,Halibut - Specialty,Finfish,lb,18.46,27.92,False,True
+P081,Oysters - Specialty,Shellfish,lb,5.92,11.2,False,True
+P082,Caviar - Specialty,Smoked & Cured,lb,22.72,38.35,False,False
+P083,Caviar - Specialty,Smoked & Cured,lb,9.88,17.07,False,True
+P084,Rockfish - Specialty,Finfish,lb,9.38,16.9,False,False
+P085,Black Cod - Specialty,Finfish,lb,9.98,18.21,False,False
+P086,Scallops - Specialty,Shellfish,lb,18.35,34.75,False,False
+P087,Smoked Black Cod - Specialty,Smoked & Cured,lb,21.3,39.32,False,False
+P088,Marinated Shrimp - Specialty,Value Added,lb,22.94,40.65,False,False
+P089,Lox - Specialty,Smoked & Cured,lb,20.04,36.47,False,False
+P090,Marinated Shrimp - Specialty,Value Added,lb,17.53,26.95,False,True
+P091,King Crab - Specialty,Crustacean,lb,10.43,16.27,False,True
+P092,Clams - Specialty,Shellfish,lb,9.63,16.82,False,True
+P093,Rockfish - Specialty,Finfish,lb,13.15,21.98,False,False
+P094,Halibut - Specialty,Finfish,lb,21.66,34.54,False,True
+P095,Marinated Shrimp - Specialty,Value Added,lb,14.54,27.21,False,False
+P096,Caviar - Specialty,Smoked & Cured,lb,15.76,27.85,False,True
+P097,Smoked Trout - Specialty,Smoked & Cured,lb,10.46,17.18,False,False
+P098,Lobster - Specialty,Crustacean,lb,19.48,35.46,False,True
+P099,Stuffed Clams - Specialty,Value Added,lb,5.54,8.85,False,True
+P100,Rockfish - Specialty,Finfish,lb,7.71,12.57,False,True
+P101,Lobster - Specialty,Crustacean,lb,11.55,18.8,False,False
+P102,Lox - Specialty,Smoked & Cured,lb,20.04,36.39,False,False
+P103,Lingcod - Specialty,Finfish,lb,5.39,9.0,False,False
+P104,Oysters - Specialty,Shellfish,lb,20.62,35.59,False,True
+P105,Clams - Specialty,Shellfish,lb,21.78,37.26,False,True
+P106,Scallops - Specialty,Shellfish,lb,18.39,30.93,False,True
+P107,Lox - Specialty,Smoked & Cured,lb,20.34,30.18,False,True
+P108,Mussels - Specialty,Shellfish,lb,7.16,10.12,False,False
+P109,Marinated Shrimp - Specialty,Value Added,lb,12.93,22.72,False,True
+P110,Crab Cakes - Specialty,Value Added,lb,7.04,12.58,False,True
+P111,Fish Cakes - Specialty,Value Added,lb,11.94,19.27,False,False
+P112,Black Cod - Specialty,Finfish,lb,17.95,25.24,False,False
+P113,Smoked Salmon - Specialty,Smoked & Cured,lb,13.67,21.61,False,False
+P114,Scallops - Specialty,Shellfish,lb,8.52,14.15,False,False
+P115,Stuffed Clams - Specialty,Value Added,lb,20.49,33.45,False,False
+P116,King Crab - Specialty,Crustacean,lb,21.61,31.19,False,False
+P117,Scallops - Specialty,Shellfish,lb,16.4,28.44,False,False
+P118,Lingcod - Specialty,Finfish,lb,22.02,32.83,False,True
+P119,Shrimp - Specialty,Crustacean,lb,11.81,21.73,False,False
+P120,Fish Cakes - Specialty,Value Added,lb,15.33,22.93,False,True
+P121,Caviar - Specialty,Smoked & Cured,lb,16.1,24.47,False,False
+P122,Caviar - Specialty,Smoked & Cured,lb,20.86,30.17,False,True
+P123,Smoked Trout - Specialty,Smoked & Cured,lb,11.12,18.8,False,False
+P124,Stuffed Clams - Specialty,Value Added,lb,11.88,22.55,False,False
+P125,Lobster - Specialty,Crustacean,lb,10.42,15.9,False,True
+P126,Mussels - Specialty,Shellfish,lb,7.39,12.33,False,True
+P127,Clams - Specialty,Shellfish,lb,19.77,30.41,False,False
+P128,Halibut - Specialty,Finfish,lb,10.92,17.26,False,False
+P129,Black Cod - Specialty,Finfish,lb,7.53,10.71,False,True
+P130,Seafood Chowder Base - Specialty,Value Added,lb,18.95,27.73,False,False
+P131,Atlantic Salmon - Specialty,Finfish,lb,16.48,26.94,False,False
+P132,King Crab - Specialty,Crustacean,lb,24.31,37.1,False,False
+P133,Pacific Salmon - Specialty,Finfish,lb,13.01,18.7,False,True
+P134,Clams - Specialty,Shellfish,lb,21.22,39.78,False,True
+P135,Oysters - Specialty,Shellfish,lb,16.16,25.99,False,True
+P136,Marinated Shrimp - Specialty,Value Added,lb,14.01,22.72,False,False
+P137,Prawns - Specialty,Crustacean,lb,17.42,29.7,False,True
+P138,Clams - Specialty,Shellfish,lb,10.29,14.82,False,True
+P139,Geoduck - Specialty,Shellfish,lb,6.5,9.11,False,False
+P140,Marinated Shrimp - Specialty,Value Added,lb,10.83,16.42,False,False
+P141,Smoked Salmon - Specialty,Smoked & Cured,lb,18.75,34.91,False,True
+P142,Smoked Salmon - Specialty,Smoked & Cured,lb,15.89,27.39,False,False
+P143,Oysters - Specialty,Shellfish,lb,6.19,11.12,False,False
+P144,Smoked Salmon - Specialty,Smoked & Cured,lb,14.37,22.3,False,False
+P145,Prawns - Specialty,Crustacean,lb,15.8,25.58,False,True
+P146,Lox - Specialty,Smoked & Cured,lb,17.07,24.12,False,True
+P147,Stuffed Clams - Specialty,Value Added,lb,24.02,45.63,False,False
+P148,Fish Cakes - Specialty,Value Added,lb,20.26,30.14,False,False
+P149,King Crab - Specialty,Crustacean,lb,24.94,40.35,False,False
+P150,Lingcod - Specialty,Finfish,lb,11.96,18.74,False,True
+P151,Mussels - Specialty,Shellfish,lb,13.23,21.8,False,False
+P152,Fish Cakes - Specialty,Value Added,lb,14.1,21.96,False,False
+P153,Rockfish - Specialty,Finfish,lb,22.3,40.42,False,True
+P154,Marinated Shrimp - Specialty,Value Added,lb,13.26,19.81,False,False
+P155,Marinated Shrimp - Specialty,Value Added,lb,17.51,31.17,False,True
+P156,Prawns - Specialty,Crustacean,lb,7.62,11.77,False,False
+P157,Atlantic Salmon - Specialty,Finfish,lb,24.46,41.69,False,True
+P158,Mussels - Specialty,Shellfish,lb,16.02,26.85,False,True
+P159,Oysters - Specialty,Shellfish,lb,14.23,20.76,False,True
+P160,Lox - Specialty,Smoked & Cured,lb,15.18,23.33,False,False
+P161,Smoked Trout - Specialty,Smoked & Cured,lb,14.14,20.82,False,True
+P162,Stuffed Clams - Specialty,Value Added,lb,19.93,29.26,False,True
+P163,Lobster - Specialty,Crustacean,lb,11.8,21.17,False,False
+P164,Tuna - Specialty,Finfish,lb,19.52,35.5,False,False
+P165,Scallops - Specialty,Shellfish,lb,15.77,24.8,False,False
+P166,Lox - Specialty,Smoked & Cured,lb,22.39,42.33,False,True
+P167,Marinated Shrimp - Specialty,Value Added,lb,9.67,17.29,False,True
+P168,Lobster - Specialty,Crustacean,lb,19.1,34.49,False,False
+P169,Scallops - Specialty,Shellfish,lb,24.3,35.55,False,False
+P170,Lingcod - Specialty,Finfish,lb,6.99,12.97,False,True
+P171,Scallops - Specialty,Shellfish,lb,22.42,42.26,False,True
+P172,Lox - Specialty,Smoked & Cured,lb,11.77,20.55,False,True
+P173,Prawns - Specialty,Crustacean,lb,12.6,19.63,False,False
+P174,Fish Cakes - Specialty,Value Added,lb,17.35,26.33,False,False
+P175,Oysters - Specialty,Shellfish,lb,13.68,19.83,False,True
+P176,Smoked Trout - Specialty,Smoked & Cured,lb,18.88,34.96,False,True
+P177,Dungeness Crab - Specialty,Crustacean,lb,10.87,17.26,False,True
+P178,Geoduck - Specialty,Shellfish,lb,13.24,23.05,False,True
+P179,Clams - Specialty,Shellfish,lb,6.58,12.08,False,True
+P180,Smoked Black Cod - Specialty,Smoked & Cured,lb,7.86,12.82,False,False
